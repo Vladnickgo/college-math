@@ -1,13 +1,18 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Заняття 25-26. Паралельне проектування і його властивості. Зображення фігур у стереометрії | Математика 10 клас</title>
-    <meta name="description" content="Паралельне проектування і його властивості. Зображення фігур у стереометрії — конспект заняття з математики для 10 класу. Розділ ІІ. Паралельність прямих і площин у просторі">
+    <title>Заняття 25-26. Паралельне проектування і його властивості. Зображення фігур у стереометрії | Математика 10
+        клас</title>
+    <meta name="description"
+        content="Паралельне проектування і його властивості. Зображення фігур у стереометрії — конспект заняття з математики для 10 класу. Розділ ІІ. Паралельність прямих і площин у просторі">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/lesson.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
     <script>
         MathJax = {
             tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
@@ -16,6 +21,7 @@
     </script>
     <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
 </head>
+
 <body>
     <header>
         <div class="container header-inner">
@@ -70,9 +76,8 @@
             <a href="#plan">План</a>
             <a href="#theory">Теорія</a>
             <a href="#examples">Приклади</a>
-            
-            <a href="#tasks"></a>
-            <a href="#homework"></a>
+            <a href="#tasks">Завдання</a>
+            <a href="#homework">Домашнє</a>
             <a href="#literature">Література</a>
         </nav>
 
@@ -81,15 +86,21 @@
             <div class="meta-grid">
                 <div class="meta-card">
                     <h4>Навчальна</h4>
-                    <p class="placeholder-note">📝 Заповніть навчальну мету.</p>
+                    <p>Ознайомити здобувачів освіти з поняттям паралельного проектування та його основними
+                        властивостями; навчити будувати зображення плоских та просторових геометричних фігур
+                        (трикутника, паралелограма, трапеції, правильного шестикутника, куба, піраміди, призми) на
+                        площині.</p>
                 </div>
                 <div class="meta-card">
                     <h4>Розвивальна</h4>
-                    <p class="placeholder-note">📝 Заповніть розвивальну мету.</p>
+                    <p>Розвивати просторову уяву, логічне мислення, графічну культуру та вміння застосовувати
+                        властивості паралельного проектування під час розв'язування геометричних задач на побудову
+                        зображень просторових фігур.</p>
                 </div>
                 <div class="meta-card">
                     <h4>Виховна</h4>
-                    <p class="placeholder-note">📝 Заповніть виховну мету.</p>
+                    <p>Виховувати охайність і точність у виконанні креслень, самостійність, наполегливість у навчанні та
+                        естетичне сприйняття геометричних форм.</p>
                 </div>
             </div>
         </section>
@@ -97,57 +108,801 @@
         <section id="plan" class="lesson-section">
             <h2>📋 План заняття</h2>
             <ol class="lesson-plan-list">
-                <li>Організаційний момент <span class="time">2 хв</span></li>
-                <li>Актуалізація опорних знань <span class="time">5 хв</span></li>
-                <li>Вивчення нового матеріалу <span class="time">40 хв</span></li>
-                <li>Розв'язування типових вправ <span class="time">25 хв</span></li>
-                <li>Підсумок заняття, рефлексія <span class="time">5 хв</span></li>
-                <li>Домашнє завдання <span class="time">3 хв</span></li>
+
+
+                <li>Паралельне проектування та його властивості;</li>
+                <li>Зображення плоских фігур у стереометрії;</li>
+                <li>Зображення просторових фігур у стереометрії.</li>
+
             </ol>
         </section>
 
-        
-        <section id="theory" class="lesson-section">
+        <section id="theory" class="lesson-section page-break">
             <h2>📖 Теоретичний матеріал</h2>
-            <p class="placeholder-note">📝 Додайте теоретичний матеріал (означення, властивості, формули).</p>
+            <div class="example-box">
+                <a href="https://aks-stereometry-ppk.lovable.app/" target="_blank">⁉️ Актуалізація опорних знань</a>
+            </div>
+
+            <h3>1. Паралельне проектування</h3>
+            <p>Для зображення просторових фігур на площині у стереометрії зазвичай використовують <strong>паралельне
+                    проектування</strong>.</p>
+            <p>Нехай дано площину \(\alpha\) і пряму \(l\), яка перетинає цю площину (мал. 27.1). Візьмемо у просторі
+                довільну точку \(A\) і проведемо через неї пряму \(l_1\), паралельну прямій \(l\) (якщо \(A \in l\), то
+                в якості \(l_1\) візьмемо саму пряму \(l\)). Пряма \(l_1\) перетне площину \(\alpha\) в деякій точці
+                \(A_1\). Точку \(A_1\) називають <strong>паралельною проекцією</strong> точки \(A\) на площину
+                \(\alpha\) в напрямі прямої \(l\) (або паралельно прямій \(l\)).</p>
+
+            <div class="figure-block">
+                <svg width="340" height="210" viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6"
+                            orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b" />
+                        </marker>
+                    </defs>
+                    <!-- Площина alpha -->
+                    <polygon points="30,180 110,120 310,120 230,180" fill="#e2e8f0" fill-opacity="0.5" stroke="#1e293b"
+                        stroke-width="1.5" />
+                    <text x="48" y="172" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">α</text>
+
+                    <!-- Пряма l (напрям проектування) -->
+                    <line x1="135" y1="20" x2="95" y2="145" stroke="#2563eb" stroke-width="1.5" />
+                    <line x1="95" y1="145" x2="85" y2="180" stroke="#2563eb" stroke-width="1.5"
+                        stroke-dasharray="4,3" />
+                    <line x1="85" y1="180" x2="78" y2="202" stroke="#2563eb" stroke-width="1.5" />
+                    <circle cx="95" cy="145" r="2.5" fill="#2563eb" />
+                    <text x="142" y="25" font-family="serif" font-style="italic" font-size="16" fill="#2563eb">l - проектуюча пряма</text>
+
+                    <!-- Пряма l1 і проекція точки A -->
+                    <line x1="215" y1="35" x2="175" y2="155" stroke="#1e293b" stroke-width="1.2"
+                        stroke-dasharray="5,4" />
+                    <circle cx="202" cy="73" r="3.5" fill="#dc2626" />
+                    <text x="213" y="75" font-family="serif" font-style="italic" font-size="16" fill="#dc2626">A</text>
+                    <text x="217" y="50" font-family="serif" font-style="italic" font-size="15" fill="#1e293b">l₁</text>
+
+                    <circle cx="175" cy="155" r="3.5" fill="#16a34a" />
+                    <text x="183" y="162" font-family="serif" font-style="italic" font-size="16"
+                        fill="#16a34a" class="text-halo">A₁ - проекція точки A</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 27.1.</strong> Паралельна проекція точки \(A\) на площину
+                    \(\alpha\) у напрямі прямої \(l\)</p>
+            </div>
+
+            <p>Якщо таким чином побудувати проекції всіх точок деякої геометричної фігури \(F\), то отримаємо фігуру
+                \(F_1\), яку називають <strong>паралельною проекцією фігури \(F\)</strong> на площину \(\alpha\) в
+                напрямі прямої \(l\) (мал. 27.2). При цьому площину \(\alpha\) називають <strong>площиною
+                    проекцій</strong>, пряму \(l\) — <strong>проектуючою прямою</strong> (або напрямом проектування), а
+                побудову проекції фігури — <strong>паралельним проектуванням</strong>.</p>
+
+            <div class="figure-block">
+                <svg width="360" height="230" viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Площина alpha -->
+                    <polygon points="25,200 115,130 335,130 245,200" fill="#e2e8f0" fill-opacity="0.5" stroke="#1e293b"
+                        stroke-width="1.5" />
+                    <text x="45" y="192" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">α</text>
+
+                    <!-- Пряма l -->
+                    <line x1="115" y1="35" x2="85" y2="170" stroke="#2563eb" stroke-width="1.5" />
+                    <line x1="85" y1="170" x2="78" y2="201" stroke="#2563eb" stroke-width="1.5"
+                        stroke-dasharray="4,3" />
+                    <line x1="78" y1="200" x2="73" y2="220" stroke="#2563eb" stroke-width="1.5" />
+                    <circle cx="85" cy="170" r="2.5" fill="#2563eb" />
+                    <text x="122" y="50" font-family="serif" font-style="italic" font-size="16" fill="#2563eb">l</text>
+
+                    <!-- Фігура F у просторі -->
+                    <path d="M 155,55 C 175,25 245,30 265,60 C 280,82 230,95 190,85 C 155,77 142,74 155,55 Z"
+                        fill="#bfdbfe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8" />
+                    <text x="205" y="65" font-family="serif" font-style="italic" font-size="16" fill="#1e3a8a">F</text>
+
+                    <!-- Проектуючі промені -->
+                    <line x1="150" y1="63" x2="128" y2="163" stroke="#64748b" stroke-width="1.1"
+                        stroke-dasharray="4,3" />
+                    <line x1="268" y1="65" x2="246" y2="165" stroke="#64748b" stroke-width="1.1"
+                        stroke-dasharray="4,3" />
+
+                    <!-- Проекція F1 на площині -->
+                    <path d="M 133,155 C 153,135 223,140 243,160 C 258,175 208,185 168,178 C 133,172 120,170 133,155 Z"
+                        fill="#bbf7d0" fill-opacity="0.7" stroke="#16a34a" stroke-width="1.8" />
+                    <text x="180" y="166" font-family="serif" font-style="italic" font-size="16"
+                        fill="#14532d">F₁</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 27.2.</strong> Паралельна проекція \(F_1\) просторової фігури
+                    \(F\)</p>
+            </div>
+            <div class="figure-block">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 270" width="320" height="270">
+                    <style>
+                        .plane {
+                            fill: none;
+                            stroke: #000;
+                            stroke-width: 1.8;
+                            stroke-linejoin: round;
+                        }
+
+                        .line-bold {
+                            fill: none;
+                            stroke: #000;
+                            stroke-width: 2.5;
+                            stroke-linecap: round;
+                            stroke-linejoin: round;
+                        }
+
+                        .line-thin {
+                            fill: none;
+                            stroke: #000;
+                            stroke-width: 1.3;
+                            stroke-linecap: round;
+                            stroke-linejoin: round;
+                        }
+
+                        .line-dashed {
+                            fill: none;
+                            stroke: #000;
+                            stroke-width: 2.2;
+                            stroke-dasharray: 5, 5;
+                        }
+
+                        /* Охайна біла обводка (halo-ефект) для написів */
+                        .text-halo {
+                            paint-order: stroke;
+                            stroke: #ffffff;
+                            stroke-width: 4.5px;
+                            stroke-linecap: round;
+                            stroke-linejoin: round;
+                        }
+
+                        .label-math {
+                            font-family: "Times New Roman", Times, serif;
+                            font-style: italic;
+                            font-size: 23px;
+                            fill: #000;
+                        }
+
+                        .label-sub {
+                            font-family: "Times New Roman", Times, serif;
+                            font-style: normal;
+                            font-weight: bold;
+                            font-size: 14px;
+                            fill: #000;
+                        }
+
+                        .label-greek {
+                            font-family: "Times New Roman", Times, serif;
+                            font-size: 22px;
+                            fill: #000;
+                        }
+                    </style>
+
+
+                    <polygon class="plane" points="108,136 310,136 236,226 34,226" />
+
+
+                    <line class="line-bold" x1="66" y1="20" x2="94" y2="144" />
+                    <line class="line-bold" x1="94" y1="144" x2="99.6" y2="169" />
+                    <circle cx="99.6" cy="169" r="3.5" fill="#000" />
+                    <line class="line-dashed" x1="99.6" y1="169" x2="112.5" y2="226" />
+                    <line class="line-bold" x1="112.5" y1="226" x2="117" y2="246" />
+
+
+
+                    <polygon class="line-bold" points="155,173 211,145 257,169 201,197" />
+                    <line class="line-thin" x1="155" y1="173" x2="257" y2="169" />
+                    <line class="line-thin" x1="211" y1="145" x2="201" y2="197" />
+
+
+                    <polygon class="line-bold" points="127,49 183,21 229,45 173,73" />
+                    <line class="line-thin" x1="127" y1="49" x2="229" y2="45" />
+                    <line class="line-thin" x1="183" y1="21" x2="173" y2="73" />
+
+
+                    <line class="line-thin" x1="127" y1="49" x2="155" y2="173" />
+                    <line class="line-thin" x1="183" y1="21" x2="211" y2="145" />
+                    <line class="line-thin" x1="229" y1="45" x2="257" y2="169" />
+                    <line class="line-thin" x1="173" y1="73" x2="201" y2="197" />
+
+
+                    <text class="label-math text-halo" x="51" y="48">l</text>
+                    <text class="label-greek text-halo" x="54" y="216">α</text>
+
+
+                    <text class="label-math text-halo" x="90" y="53">A<tspan class="label-sub" dy="5">0</tspan></text>
+
+
+                    <text class="label-math text-halo" x="215" y="34">F<tspan class="label-sub" dy="5">0</tspan></text>
+
+
+                    <text class="label-math text-halo" x="128" y="185">A</text>
+
+
+                    <text class="label-math text-halo" x="225" y="203">F</text>
+                </svg>
+            </div>
+
+            <p>Зауважимо, що за допомогою паралельного проектування на площину зображення предметів схоже на тіні від
+                них, утворені сонячними променями, оскільки сонячні промені можна вважати паралельними.</p>
+
+            <h3 class="page-break">2. Властивості паралельного проектування</h3>
+            <p>Розглянемо основні властивості паралельного проектування для відрізків і прямих, які не паралельні
+                проектуючим прямим.</p>
+
+            <div class="definition">
+                <p><strong>Властивість 1.</strong> Паралельною проекцією прямої є пряма, а проекцією відрізка — відрізок
+                    (мал. 27.3).</p>
+                    <div class="figure-block">
+                        <svg width="560" height="190" viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Мал. 27.3 -->
+                            <g transform="translate(10, 10)">
+                                <polygon points="5,155 45,105 165,105 125,155" fill="#e2e8f0" fill-opacity="0.5"
+                                    stroke="#1e293b" stroke-width="1.3" />
+                                <text x="18" y="148" font-family="serif" font-style="italic" font-size="14">α</text>
+                                <line x1="40" y1="25" x2="135" y2="55" stroke="#2563eb" stroke-width="1.8" />
+                                <circle cx="55" cy="30" r="2.5" fill="#dc2626" /><text x="50" y="22" font-family="serif"
+                                    font-style="italic" font-size="14">A</text>
+                                <circle cx="115" cy="49" r="2.5" fill="#dc2626" /><text x="115" y="42" font-family="serif"
+                                    font-style="italic" font-size="14">B</text>
+                                <line x1="55" y1="30" x2="43" y2="128" stroke="#64748b" stroke-dasharray="3,3" />
+                                <line x1="115" y1="49" x2="103" y2="138" stroke="#64748b" stroke-dasharray="3,3" />
+                                <line x1="28" y1="125" x2="123" y2="141" stroke="#16a34a" stroke-width="1.8" />
+                                <circle cx="43" cy="128" r="2.5" fill="#16a34a" /><text x="35" y="142" font-family="serif"
+                                    font-style="italic" font-size="14">A₁</text>
+                                <circle cx="103" cy="138" r="2.5" fill="#16a34a" /><text x="103" y="150" font-family="serif"
+                                    font-style="italic" font-size="14">B₁</text>
+                                <text x="65" y="175" font-family="sans-serif" font-weight="bold" font-size="12"
+                                    fill="#1e293b">Мал. 27.3</text>
+                            </g>
+        
+
+                        </svg>
+                    </div>
+        
+            </div>
+
+            <div class="definition">
+                <p><strong>Властивість 2.</strong> Паралельною проекцією двох паралельних прямих є паралельні прямі або
+                    одна пряма (мал. 27.4). Паралельною проекцією двох паралельних відрізків є паралельні відрізки або
+                    відрізки, що лежать на одній прямій (мал. 27.5).</p>
+                    <div class="figure-block">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 275" width="820" height="275">
+                            <style>
+                              .plane {
+                                fill: none;
+                                stroke: #000;
+                                stroke-width: 1.8;
+                                stroke-linejoin: round;
+                              }
+                              .line-bold {
+                                fill: none;
+                                stroke: #000;
+                                stroke-width: 2.5;
+                                stroke-linecap: round;
+                                stroke-linejoin: round;
+                              }
+                              .line-thin {
+                                fill: none;
+                                stroke: #000;
+                                stroke-width: 1.5;
+                                stroke-linecap: round;
+                                stroke-linejoin: round;
+                              }
+                              .line-dashed {
+                                fill: none;
+                                stroke: #000;
+                                stroke-width: 2.2;
+                                stroke-dasharray: 5, 5;
+                              }
+                              /* Охайна біла контурна обводка (halo) для читабельності написів */
+                              .text-halo {
+                                paint-order: stroke;
+                                stroke: #ffffff;
+                                stroke-width: 5px;
+                                stroke-linecap: round;
+                                stroke-linejoin: round;
+                              }
+                              .label-math {
+                                font-family: "Times New Roman", Times, serif;
+                                font-style: italic;
+                                font-size: 23px;
+                                fill: #000;
+                              }
+                              .label-sub {
+                                font-family: "Times New Roman", Times, serif;
+                                font-style: normal;
+                                font-weight: bold;
+                                font-size: 14px;
+                                fill: #000;
+                              }
+                              .label-greek {
+                                font-family: "Times New Roman", Times, serif;
+                                font-size: 22px;
+                                fill: #000;
+                              }
+                            </style>
+                          
+                            
+                            <g id="left-diagram">
+                              
+                              <polygon class="plane" points="122,163 342,163 262,238 42,238" />
+                          
+                              
+                              <line class="line-bold" x1="78" y1="68" x2="106" y2="192" />
+                              <circle cx="106" cy="192" r="3.5" fill="#000" />
+                              
+                              <line class="line-dashed" x1="106" y1="192" x2="116.4" y2="238" />
+                              <line class="line-bold" x1="116.4" y1="238" x2="122" y2="262" />
+                          
+                              
+                              
+                              
+                              <line class="line-bold" x1="114" y1="108" x2="194" y2="62" />
+                              <line class="line-bold" x1="142" y1="206" x2="222" y2="186" />
+                              <line class="line-thin" x1="114" y1="108" x2="142" y2="206" />
+                              <line class="line-thin" x1="194" y1="62" x2="222" y2="186" />
+                          
+                              
+                              
+                              <line class="line-bold" x1="162" y1="118" x2="242" y2="72" />
+                              <line class="line-bold" x1="190" y1="216" x2="270" y2="196" />
+                              <line class="line-thin" x1="162" y1="118" x2="190" y2="216" />
+                              <line class="line-thin" x1="242" y1="72" x2="270" y2="196" />
+                          
+                              
+                              <text class="label-math text-halo" x="63" y="96">l</text>
+                              <text class="label-greek text-halo" x="72" y="229">α</text>
+                          
+                              <text class="label-math text-halo" x="92" y="95">A<tspan class="label-sub" dy="5">0</tspan></text>
+                              <text class="label-math text-halo" x="184" y="48">B<tspan class="label-sub" dy="5">0</tspan></text>
+                              <text class="label-math text-halo" x="132" y="132">C<tspan class="label-sub" dy="5">0</tspan></text>
+                              <text class="label-math text-halo" x="234" y="59">D<tspan class="label-sub" dy="5">0</tspan></text>
+                          
+                              <text class="label-math text-halo" x="121" y="224">A</text>
+                              <text class="label-math text-halo" x="225" y="185">B</text>
+                              <text class="label-math text-halo" x="172" y="233">C</text>
+                              <text class="label-math text-halo" x="275" y="198">D</text>
+                            </g>
+                          
+                            
+                            <g id="right-diagram" transform="translate(410, 0)">
+                              
+                              <polygon class="plane" points="122,163 342,163 262,238 42,238" />
+                          
+                              
+                              <line class="line-bold" x1="78" y1="68" x2="106" y2="192" />
+                              <circle cx="106" cy="192" r="3.5" fill="#000" />
+                              <line class="line-dashed" x1="106" y1="192" x2="116.4" y2="238" />
+                              <line class="line-bold" x1="116.4" y1="238" x2="122" y2="262" />
+                          
+                              
+                              
+                              <line class="line-bold" x1="122" y1="213" x2="318" y2="173" />
+                          
+                              
+                              
+                              <line class="line-bold" x1="114" y1="108" x2="170" y2="56" />
+                              <line class="line-thin" x1="114" y1="108" x2="142" y2="209" />
+                              <line class="line-thin" x1="170" y1="56" x2="204" y2="196.3" />
+                          
+                              
+                              
+                              <line class="line-bold" x1="196" y1="106" x2="246" y2="62" />
+                              <line class="line-thin" x1="196" y1="106" x2="218" y2="192" />
+                              <line class="line-thin" x1="246" y1="62" x2="278" y2="181.2" />
+                          
+                              
+                              <text class="label-math text-halo" x="63" y="96">l</text>
+                              <text class="label-greek text-halo" x="72" y="229">α</text>
+                          
+                              <text class="label-math text-halo" x="88" y="98">A<tspan class="label-sub" dy="5">0</tspan></text>
+                              <text class="label-math text-halo" x="160" y="43">B<tspan class="label-sub" dy="5">0</tspan></text>
+                              <text class="label-math text-halo" x="176" y="93">C<tspan class="label-sub" dy="5">0</tspan></text>
+                              <text class="label-math text-halo" x="236" y="51">D<tspan class="label-sub" dy="5">0</tspan></text>
+                          
+                              <text class="label-math text-halo" x="133" y="232">A</text>
+                              <text class="label-math text-halo" x="195" y="220">B</text>
+                              <text class="label-math text-halo" x="220" y="215">C</text>
+                              <text class="label-math text-halo" x="271" y="205">D</text>
+                            </g>
+                          </svg>
+                    </div>
+            </div>
+
+            <div class="definition">
+                <p><strong>Властивість 3.</strong> Відношення довжин паралельних відрізків (або відрізків, що лежать на
+                    одній прямій) дорівнює відношенню довжин їхніх паралельних проекцій:
+                    $$\frac{AB}{CD} = \frac{A_1B_1}{C_1D_1} \quad (\text{мал. 27.5}).$$</p>
+                    <div class="figure-block">
+                        <svg width="560" height="190" viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg">
+          
+                             <!-- Мал. 27.5 -->
+                            <g transform="translate(80, 10)">
+                                <polygon points="5,155 45,105 165,105 125,155" fill="#e2e8f0" fill-opacity="0.5"
+                                    stroke="#1e293b" stroke-width="1.3" />
+                                <text x="18" y="148" font-family="serif" font-style="italic" font-size="14">α</text>
+                                <line x1="40" y1="25" x2="120" y2="41" stroke="#2563eb" stroke-width="1.8" />
+                                <circle cx="40" cy="25" r="2.5" fill="#dc2626" /><text x="32" y="20" font-family="serif"
+                                    font-style="italic" font-size="13">A</text>
+                                <circle cx="120" cy="41" r="2.5" fill="#dc2626" /><text x="122" y="38" font-family="serif"
+                                    font-style="italic" font-size="13">B</text>
+        
+                                <line x1="65" y1="52" x2="115" y2="62" stroke="#2563eb" stroke-width="1.8" />
+                                <circle cx="65" cy="52" r="2.5" fill="#dc2626" /><text x="55" y="50" font-family="serif"
+                                    font-style="italic" font-size="13">C</text>
+                                <circle cx="115" cy="62" r="2.5" fill="#dc2626" /><text x="118" y="62" font-family="serif"
+                                    font-style="italic" font-size="13">D</text>
+        
+                                <line x1="40" y1="25" x2="30" y2="122" stroke="#64748b" stroke-dasharray="3,3" />
+                                <line x1="120" y1="41" x2="110" y2="135" stroke="#64748b" stroke-dasharray="3,3" />
+                                <line x1="65" y1="52" x2="55" y2="138" stroke="#64748b" stroke-dasharray="3,3" />
+                                <line x1="115" y1="62" x2="105" y2="146" stroke="#64748b" stroke-dasharray="3,3" />
+        
+                                <line x1="30" y1="122" x2="110" y2="135" stroke="#16a34a" stroke-width="1.8" />
+                                <circle cx="30" cy="122" r="2.5" fill="#16a34a" /><text x="20" y="132" font-family="serif"
+                                    font-style="italic" font-size="13">A₁</text>
+                                <circle cx="110" cy="135" r="2.5" fill="#16a34a" /><text x="113" y="135" font-family="serif"
+                                    font-style="italic" font-size="13">B₁</text>
+        
+                                <line x1="55" y1="138" x2="105" y2="146" stroke="#16a34a" stroke-width="1.8" />
+                                <circle cx="55" cy="138" r="2.5" fill="#16a34a" /><text x="45" y="149" font-family="serif"
+                                    font-style="italic" font-size="13">C₁</text>
+                                <circle cx="105" cy="146" r="2.5" fill="#16a34a" /><text x="108" y="151" font-family="serif"
+                                    font-style="italic" font-size="13">D₁</text>
+        
+                                <text x="65" y="175" font-family="sans-serif" font-weight="bold" font-size="12"
+                                    fill="#1e293b">Мал. 27.5</text>
+                            </g>
+                        </svg>
+                    </div>
+            </div>
+
+
+
+            <div class="example-box">
+                <p><strong>Наслідок.</strong> Паралельною проекцією середини відрізка є середина проекції цього
+                    відрізка.</p>
+            </div>
+
+            <p>Зауважимо, що при паралельному проектуванні <strong>не зберігаються</strong> довжини відрізків, величини
+                кутів, перпендикулярність прямих та відношення довжин непаралельних відрізків.</p>
+
+            <h3 class="page-break">3. Зображення плоских фігур у стереометрії</h3>
+            <p>Зображенням фігури \(F\) називають будь-яку фігуру \(F'\), подібну паралельній проекції \(F_1\) фігури
+                \(F\) на деяку площину. Зважаючи на властивості паралельного проектування, сформулюємо правила
+                зображення найпоширеніших плоских фігур у стереометрії:</p>
+
+            <ul class="def-list">
+                <li><strong>Трикутник.</strong> Зображенням будь-якого трикутника (рівностороннього, рівнобедреного,
+                    прямокутного, різностороннього) є <em>довільний трикутник</em> (мал. 27.7). При цьому медіана
+                    трикутника зображується медіаною, середня лінія — середньою лінією.</li>
+                <li><strong>Паралелограм.</strong> Зображенням будь-якого паралелограма (зокрема, прямокутника, ромба,
+                    квадрата) є <em>довільний паралелограм</em> (мал. 27.8).</li>
+                <li><strong>Трапеція.</strong> Зображенням будь-якої трапеції (зокрема, рівнобічної та прямокутної) є
+                    <em>довільна трапеція</em> (мал. 27.9), у якої зберігається відношення довжин основ.
+                </li>
+                <li><strong>Правильний шестикутник.</strong> Оскільки протилежні сторони правильного шестикутника
+                    \(ABCDEF\) паралельні й рівні, а діагоналі \(AD\), \(BE\) і \(CF\) паралельні відповідним сторонам і
+                    вдвічі більші за них, то для його зображення будують довільний паралелограм \(ABOF\) (де \(O\) —
+                    центр шестикутника), а решту вершин \(C, D, E\) будують як точки, симетричні вершинам \(F, A, B\)
+                    відносно точки \(O\) (мал. 27.10).</li>
+                <li><strong>Коло.</strong> Зображенням кола є <em>еліпс</em>.</li>
+            </ul>
+
+            <div class="figure-block">
+                <svg width="580" height="160" viewBox="0 0 580 160" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Трикутник -->
+                    <g transform="translate(10, 10)">
+                        <polygon points="45,15 10,115 115,100" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" />
+                        <line x1="45" y1="15" x2="62.5" y2="107.5" stroke="#dc2626" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <text x="42" y="10" font-family="serif" font-style="italic" font-size="13">B</text>
+                        <text x="0" y="122" font-family="serif" font-style="italic" font-size="13">A</text>
+                        <text x="118" y="105" font-family="serif" font-style="italic" font-size="13">C</text>
+                        <text x="58" y="122" font-family="serif" font-style="italic" font-size="13">M</text>
+                        <text x="35" y="142" font-family="sans-serif" font-weight="bold" font-size="12">Мал. 27.7</text>
+                    </g>
+
+                    <!-- Паралелограм -->
+                    <g transform="translate(150, 10)">
+                        <polygon points="35,25 125,25 100,105 10,105" fill="#eff6ff" stroke="#2563eb"
+                            stroke-width="1.8" />
+                        <line x1="35" y1="25" x2="100" y2="105" stroke="#64748b" stroke-width="1.1"
+                            stroke-dasharray="3,3" />
+                        <line x1="125" y1="25" x2="10" y2="105" stroke="#64748b" stroke-width="1.1"
+                            stroke-dasharray="3,3" />
+                        <text x="27" y="20" font-family="serif" font-style="italic" font-size="13">B</text>
+                        <text x="128" y="22" font-family="serif" font-style="italic" font-size="13">C</text>
+                        <text x="103" y="112" font-family="serif" font-style="italic" font-size="13">D</text>
+                        <text x="0" y="112" font-family="serif" font-style="italic" font-size="13">A</text>
+                        <text x="38" y="142" font-family="sans-serif" font-weight="bold" font-size="12">Мал. 27.8</text>
+                    </g>
+
+                    <!-- Трапеція -->
+                    <g transform="translate(300, 10)">
+                        <polygon points="35,25 95,25 120,105 10,105" fill="#eff6ff" stroke="#2563eb"
+                            stroke-width="1.8" />
+                        <text x="27" y="20" font-family="serif" font-style="italic" font-size="13">B</text>
+                        <text x="98" y="22" font-family="serif" font-style="italic" font-size="13">C</text>
+                        <text x="123" y="112" font-family="serif" font-style="italic" font-size="13">D</text>
+                        <text x="0" y="112" font-family="serif" font-style="italic" font-size="13">A</text>
+                        <text x="38" y="142" font-family="sans-serif" font-weight="bold" font-size="12">Мал. 27.9</text>
+                    </g>
+
+                    <!-- Правильний шестикутник -->
+                    <g transform="translate(445, 10)">
+                        <polygon points="45,20 95,20 115,65 85,110 35,110 15,65" fill="#eff6ff" stroke="#2563eb"
+                            stroke-width="1.8" />
+                        <line x1="45" y1="20" x2="85" y2="110" stroke="#64748b" stroke-width="1"
+                            stroke-dasharray="3,3" />
+                        <line x1="95" y1="20" x2="35" y2="110" stroke="#64748b" stroke-width="1"
+                            stroke-dasharray="3,3" />
+                        <line x1="15" y1="65" x2="115" y2="65" stroke="#64748b" stroke-width="1"
+                            stroke-dasharray="3,3" />
+                        <circle cx="65" cy="65" r="2.2" fill="#dc2626" />
+                        <text x="68" y="61" font-family="serif" font-style="italic" font-size="12">O</text>
+                        <text x="38" y="15" font-family="serif" font-style="italic" font-size="12">B</text>
+                        <text x="98" y="17" font-family="serif" font-style="italic" font-size="12">C</text>
+                        <text x="118" y="68" font-family="serif" font-style="italic" font-size="12">D</text>
+                        <text x="87" y="118" font-family="serif" font-style="italic" font-size="12">E</text>
+                        <text x="27" y="118" font-family="serif" font-style="italic" font-size="12">F</text>
+                        <text x="3" y="68" font-family="serif" font-style="italic" font-size="12">A</text>
+                        <text x="35" y="142" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                            27.10</text>
+                    </g>
+                </svg>
+            </div>
+
+            <h3 class="page-break">4. Зображення просторових фігур у стереометрії</h3>
+            <p>Для наочності зображень просторових тіл на кресленнях невидимі лінії (ребра, осі тощо) зображують
+                <strong>штриховими лініями</strong>, а видимі — <strong>суцільними</strong>.
+            </p>
+            <ul class="def-list">
+                <li><strong>Куб та прямокутний паралелепіпед.</strong> Усі грані куба (або прямокутного паралелепіпеда)
+                    є квадратами (прямокутниками), тому на зображенні вони мають вигляд паралелограмів, а бічні ребра
+                    паралельні та рівні (мал. 27.12).</li>
+                <li><strong>Піраміда.</strong> Спочатку зображують основу піраміди (многокутник), потім позначають
+                    вершину піраміди та сполучають її відрізками з вершинами основи. На малюнку 27.13 зображено трикутну
+                    піраміду (тетраедр) \(SABC\), а на малюнку 27.14 — чотирикутну піраміду \(SABCD\).</li>
+                <li><strong>Призма.</strong> Спочатку зображують одну з основ призми, проводять паралельні та рівні між
+                    собою бічні ребра, а їхні кінці сполучають відрізками, утворюючи другу основу, рівну першій (мал.
+                    27.15 — трикутна призма \(ABCA_1B_1C_1\)).</li>
+            </ul>
+
+            <div class="figure-block">
+                <svg width="580" height="200" viewBox="0 0 580 200" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Куб -->
+                    <g transform="translate(10, 15)">
+                        <!-- Невидимі ребра -->
+                        <line x1="40" y1="30" x2="40" y2="115" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <line x1="40" y1="115" x2="10" y2="145" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <line x1="40" y1="115" x2="125" y2="115" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <!-- Видимі ребра -->
+                        <polygon points="10,60 95,60 95,145 10,145" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <polyline points="10,60 40,30 125,30 95,60" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <polyline points="125,30 125,115 95,145" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <text x="2" y="154" font-family="serif" font-style="italic" font-size="12">A</text>
+                        <text x="98" y="154" font-family="serif" font-style="italic" font-size="12">B</text>
+                        <text x="128" y="118" font-family="serif" font-style="italic" font-size="12">C</text>
+                        <text x="43" y="110" font-family="serif" font-style="italic" font-size="12">D</text>
+                        <text x="0" y="58" font-family="serif" font-style="italic" font-size="12">A₁</text>
+                        <text x="98" y="62" font-family="serif" font-style="italic" font-size="12">B₁</text>
+                        <text x="128" y="30" font-family="serif" font-style="italic" font-size="12">C₁</text>
+                        <text x="35" y="24" font-family="serif" font-style="italic" font-size="12">D₁</text>
+                        <text x="35" y="175" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                            27.12</text>
+                    </g>
+
+                    <!-- Трикутна піраміда -->
+                    <g transform="translate(160, 15)">
+                        <line x1="10" y1="125" x2="120" y2="125" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <polyline points="10,125 55,148 120,125" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="65" y1="20" x2="10" y2="125" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="65" y1="20" x2="55" y2="148" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="65" y1="20" x2="120" y2="125" stroke="#1e293b" stroke-width="1.7" />
+                        <text x="63" y="14" font-family="serif" font-style="italic" font-size="13">S</text>
+                        <text x="0" y="130" font-family="serif" font-style="italic" font-size="13">A</text>
+                        <text x="52" y="160" font-family="serif" font-style="italic" font-size="13">B</text>
+                        <text x="123" y="130" font-family="serif" font-style="italic" font-size="13">C</text>
+                        <text x="35" y="175" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                            27.13</text>
+                    </g>
+
+                    <!-- Чотирикутна піраміда -->
+                    <g transform="translate(305, 15)">
+                        <polyline points="10,145 38,115 125,115" fill="none" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <line x1="68" y1="20" x2="38" y2="115" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <polyline points="10,145 97,145 125,115" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="68" y1="20" x2="10" y2="145" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="68" y1="20" x2="97" y2="145" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="68" y1="20" x2="125" y2="115" stroke="#1e293b" stroke-width="1.7" />
+                        <text x="65" y="14" font-family="serif" font-style="italic" font-size="13">S</text>
+                        <text x="0" y="152" font-family="serif" font-style="italic" font-size="13">A</text>
+                        <text x="100" y="152" font-family="serif" font-style="italic" font-size="13">B</text>
+                        <text x="128" y="118" font-family="serif" font-style="italic" font-size="13">C</text>
+                        <text x="41" y="111" font-family="serif" font-style="italic" font-size="13">D</text>
+                        <text x="35" y="175" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                            27.14</text>
+                    </g>
+
+                    <!-- Трикутна призма -->
+                    <g transform="translate(450, 15)">
+                        <line x1="10" y1="125" x2="115" y2="125" stroke="#64748b" stroke-width="1.3"
+                            stroke-dasharray="4,3" />
+                        <polyline points="10,125 55,148 115,125" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <polygon points="10,35 55,58 115,35" fill="none" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="10" y1="35" x2="10" y2="125" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="55" y1="58" x2="55" y2="148" stroke="#1e293b" stroke-width="1.7" />
+                        <line x1="115" y1="35" x2="115" y2="125" stroke="#1e293b" stroke-width="1.7" />
+                        <text x="0" y="130" font-family="serif" font-style="italic" font-size="13">A</text>
+                        <text x="52" y="160" font-family="serif" font-style="italic" font-size="13">B</text>
+                        <text x="118" y="130" font-family="serif" font-style="italic" font-size="13">C</text>
+                        <text x="0" y="33" font-family="serif" font-style="italic" font-size="13">A₁</text>
+                        <text x="57" y="53" font-family="serif" font-style="italic" font-size="13">B₁</text>
+                        <text x="118" y="33" font-family="serif" font-style="italic" font-size="13">C₁</text>
+                        <text x="32" y="175" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                            27.15</text>
+                    </g>
+                </svg>
+            </div>
         </section>
 
-        <section id="examples" class="lesson-section">
+        <section id="examples" class="lesson-section page-break">
             <h2>💡 Розібрані приклади</h2>
-            <p class="placeholder-note">📝 Додайте розібрані приклади у блоках <code>&lt;div class="example-box"&gt;</code>.</p>
+
+            <div class="example-box">
+                <p><strong>Приклад 1 (Задача 1).</strong> Чи може паралельною проекцією двох мимобіжних прямих бути пара
+                    паралельних прямих?</p>
+                <details>
+                    <summary><strong>Розв'язання:</strong></summary>
+                    <p><strong>Так, може.</strong> Розглянемо, наприклад, куб \(ABCDA_1B_1C_1D_1\) (мал. 27.12). Прямі
+                        \(AA_1\) і \(BC\) — мимобіжні. Якщо спроектувати їх на площину грані \(ABCD\) у напрямі,
+                        наприклад, діагоналі \(A_1B\), то проекцією прямої \(AA_1\) буде пряма \(AB\), а проекцією
+                        прямої \(BC\) — сама пряма \(BC\). Якщо ж проектувати на площину \(DCC_1D_1\) у напрямі ребра
+                        \(AD\), то проекцією прямої \(AA_1\) буде пряма \(DD_1\), а проекцією прямої \(BC\) — пряма
+                        \(CC_1\). Прямі \(DD_1\) і \(CC_1\) паралельні.</p>
+                    <p><em>Відповідь:</em> Так, може.</p>
+                </details>
+            </div>
+
+            <div class="example-box page-break">
+                <p><strong>Приклад 2 (Задача 2).</strong> Трикутник \(A_1B_1C_1\) — зображення рівностороннього
+                    трикутника \(ABC\). Побудувати зображення висоти \(BK\) трикутника \(ABC\).</p>
+                <details>
+                    <summary><strong>Розв'язання:</strong></summary>
+                    <p>У рівносторонньому трикутнику \(ABC\) висота \(BK\), проведена до сторони \(AC\), є також і його
+                        медіаною, тобто точка \(K\) — середина сторони \(AC\).</p>
+                    <p>За наслідком із властивостей паралельного проектування проекцією середини відрізка є середина
+                        проекції цього відрізка. Отже, точка \(K_1\) — зображення точки \(K\) — є серединою сторони
+                        \(A_1C_1\). Тоді відрізок \(B_1K_1\) (медіана трикутника \(A_1B_1C_1\)) є зображенням висоти
+                        \(BK\) (мал. 27.16).</p>
+                    <div class="figure-block">
+                        <svg width="240" height="160" viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="75,20 25,130 205,115" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" />
+                            <line x1="75" y1="20" x2="115" y2="122.5" stroke="#dc2626" stroke-width="1.8" />
+                            <circle cx="115" cy="122.5" r="2.5" fill="#dc2626" />
+                            <text x="72" y="14" font-family="serif" font-style="italic" font-size="14">B₁</text>
+                            <text x="12" y="136" font-family="serif" font-style="italic" font-size="14">A₁</text>
+                            <text x="208" y="120" font-family="serif" font-style="italic" font-size="14">C₁</text>
+                            <text x="112" y="138" font-family="serif" font-style="italic" font-size="14">K₁</text>
+                        </svg>
+                        <p class="figure-caption"><strong>Мал. 27.16</strong></p>
+                    </div>
+                </details>
+            </div>
+
+            <div class="example-box page-break">
+                <p><strong>Приклад 3 (Задача 3).</strong> Паралелограм \(A_1B_1C_1D_1\) — зображення ромба \(ABCD\), у
+                    якого \(\angle A = 60^\circ\). Побудувати зображення висоти ромба, проведеної з вершини \(B\) до
+                    сторони \(AD\).</p>
+                <details>
+                    <summary><strong>Розв'язання:</strong></summary>
+                    <p>Нехай \(BK\) — висота ромба \(ABCD\), проведена до сторони \(AD\) (мал. 27.17). Розглянемо
+                        прямокутний трикутник \(ABK\) (\(\angle AKB = 90^\circ\)). Оскільки \(\angle A = 60^\circ\), то
+                        \(\angle ABK = 30^\circ\). За властивістю катета, що лежить проти кута \(30^\circ\), маємо: \(AK
+                        = \frac{1}{2}AB\). Оскільки \(AB = AD\) (як сторони ромба), то \(AK = \frac{1}{2}AD\), тобто
+                        точка \(K\) — середина сторони \(AD\).</p>
+                    <p>Отже, на зображенні ромба — паралелограмі \(A_1B_1C_1D_1\) — треба знайти точку \(K_1\) —
+                        середину сторони \(A_1D_1\) — і сполучити її з вершиною \(B_1\). Відрізок \(B_1K_1\) є шуканим
+                        зображенням висоти \(BK\) (мал. 27.18).</p>
+                    <div class="figure-block">
+                        <svg width="420" height="160" viewBox="0 0 420 160" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Оригінал (Мал. 27.17) -->
+                            <g transform="translate(10, 10)">
+                                <polygon points="65,20 165,20 115,107 15,107" fill="#f8fafc" stroke="#1e293b"
+                                    stroke-width="1.6" />
+                                <line x1="65" y1="20" x2="65" y2="107" stroke="#dc2626" stroke-width="1.6" />
+                                <polyline points="65,97 75,97 75,107" fill="none" stroke="#1e293b" stroke-width="1.1" />
+                                <text x="60" y="14" font-family="serif" font-style="italic" font-size="14">B</text>
+                                <text x="168" y="22" font-family="serif" font-style="italic" font-size="14">C</text>
+                                <text x="118" y="114" font-family="serif" font-style="italic" font-size="14">D</text>
+                                <text x="3" y="114" font-family="serif" font-style="italic" font-size="14">A</text>
+                                <text x="61" y="122" font-family="serif" font-style="italic" font-size="14">K</text>
+                                <text x="32" y="101" font-family="serif" font-size="11">60°</text>
+                                <text x="55" y="142" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                                    27.17</text>
+                            </g>
+                            <!-- Зображення (Мал. 27.18) -->
+                            <g transform="translate(220, 10)">
+                                <polygon points="40,30 170,30 140,110 10,110" fill="#eff6ff" stroke="#2563eb"
+                                    stroke-width="1.8" />
+                                <line x1="40" y1="30" x2="75" y2="110" stroke="#dc2626" stroke-width="1.8" />
+                                <circle cx="75" cy="110" r="2.5" fill="#dc2626" />
+                                <text x="35" y="24" font-family="serif" font-style="italic" font-size="14">B₁</text>
+                                <text x="173" y="32" font-family="serif" font-style="italic" font-size="14">C₁</text>
+                                <text x="143" y="116" font-family="serif" font-style="italic" font-size="14">D₁</text>
+                                <text x="0" y="116" font-family="serif" font-style="italic" font-size="14">A₁</text>
+                                <text x="72" y="125" font-family="serif" font-style="italic" font-size="14">K₁</text>
+                                <text x="60" y="142" font-family="sans-serif" font-weight="bold" font-size="12">Мал.
+                                    27.18</text>
+                            </g>
+                        </svg>
+                    </div>
+                </details>
+            </div>
         </section>
-        
 
-        
-
-        <section id="tasks" class="lesson-section">
-            <h2>✏️ </h2>
+        <section id="tasks" class="lesson-section page-break">
+            <h2>✏️ Завдання для самостійної роботи</h2>
             <ol class="tasks-list">
-                <li>Завдання 1</li>
-                <li>Завдання 2</li>
-                <li>Завдання 3</li>
+                <li>
+                    <p><strong>(Усно, впр. 27.1).</strong> Чи може паралельною проекцією відрізка бути точка? А променя?
+                    </p>
+                </li>
+                <li>
+                    <p><strong>(Усно, впр. 27.3).</strong> Якою фігурою може бути паралельна проекція двох перетинних
+                        прямих?</p>
+                </li>
+                <li>
+                    <p><strong>(Вправа 27.5).</strong> Чи можуть рівні відрізки мати нерівні паралельні проекції? Чи
+                        можуть нерівні відрізки мати рівні паралельні проекції? Відповідь обґрунтуйте та проілюструйте
+                        на прикладах.</p>
+                </li>
+                <li>
+                    <p><strong>(Вправа 27.7).</strong> Точка \(C\) ділить відрізок \(AB\) у відношенні \(AC : CB = 2 :
+                        3\). Точки \(A_1, B_1, C_1\) — паралельні проекції точок \(A, B, C\) відповідно на деяку
+                        площину. Знайдіть відношення \(A_1C_1 : C_1B_1\).</p>
+                </li>
+                <li>
+                    <p><strong>(Вправа 27.9).</strong> Паралелограм \(A_1B_1C_1D_1\) є зображенням квадрата \(ABCD\).
+                        Побудуйте зображення перпендикуляра, проведеного із центра квадрата \(O\) до сторони \(AD\).</p>
+                </li>
+                <li>
+                    <p><strong>(Вправа 27.13).</strong> Трикутник \(A_1B_1C_1\) — зображення прямокутного трикутника
+                        \(ABC\) з гіпотенузою \(AB\) та гострим кутом \(A = 30^\circ\). Побудуйте зображення висоти
+                        \(CD\) трикутника \(ABC\).</p>
+                </li>
             </ol>
         </section>
 
-        <section id="homework" class="lesson-section">
-            <h2></h2>
+        <section id="homework" class="lesson-section page-break">
+            <h2>🏠 Домашнє завдання</h2>
             <div class="homework-box">
-                <p class="placeholder-note">📝 Заповніть вміст.</p>
+                <p>1. Опрацювати § 27 підручника (Істер О. С., с. 248–256).</p>
+                <p>2. Виконати письмово вправи:</p>
+                <ul style="margin-left: 20px; margin-top: 5px;">
+                    <li>№ 27.2 (усно)</li>
+                    <li>№ 27.6</li>
+                    <li>№ 27.8</li>
+                    <li>№ 27.10</li>
+                    <li>№ 27.14</li>
+                </ul>
+                <p>3. <em>Додатково (для охочих):</em> Виконати вправу № 27.17 — побудувати зображення висот рівнобічної
+                    трапеції \(ABCD\) (\(AD \parallel BC\)), якщо \(AD = 10\text{ см}\), \(BC = 4\text{ см}\).</p>
             </div>
         </section>
 
         <section id="literature" class="lesson-section">
             <h2>📚 Література</h2>
             <ul class="lit-list-lesson">
-                
-                <li>Мерзляк А. Г., Номіровський Д. А., Полонський В. Б., Якір М. С. Математика : алгебра і початки аналізу та геометрія : рівень стандарту : підручник для 10 класу ЗЗСО. Харків : Гімназія, 2018.</li>
-                
-
-                <li>Істер О. С. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10 кл. Київ : Генеза, 2018. 384 с.</li>
-                
-
-                <li>Бевз Г. П., Бевз В. Г. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10 кл. Київ : Освіта, 2018. 288 с.</li>
-                
+                <li>Істер О. С. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10
+                    кл. Київ : Генеза, 2018. 384 с. (§ 27, с. 248–258).</li>
+                <li>Мерзляк А. Г., Номіровський Д. А., Полонський В. Б., Якір М. С. Математика : алгебра і початки
+                    аналізу та геометрія : рівень стандарту : підручник для 10 класу ЗЗСО. Харків : Гімназія, 2018.</li>
+                <li>Бевз Г. П., Бевз В. Г. Математика : алгебра і початки аналізу та геометрія, рівень стандарту :
+                    підруч. для 10 кл. Київ : Освіта, 2018. 288 с.</li>
             </ul>
         </section>
 
@@ -171,12 +926,13 @@
                 <p>м. Путивль, Сумська область</p>
             </div>
             <div>
-                <p>© 2025 Сайт викладача математики</p>
-                <p><a href="mailto:math.rudnev@example.com">math.rudnev@example.com</a></p>
+                <p>© 2026 Сайт викладача математики</p>
+                <p><a href="putped.edu.ua">putped.edu.ua</a></p>
             </div>
         </div>
     </footer>
 
     <script src="../js/script.js"></script>
 </body>
+
 </html>
