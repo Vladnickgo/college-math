@@ -70,9 +70,8 @@
             <a href="#plan">План</a>
             <a href="#theory">Теорія</a>
             <a href="#examples">Приклади</a>
-            
-            <a href="#tasks"></a>
-            <a href="#homework"></a>
+            <a href="#tasks">Завдання</a>
+            <a href="#homework">Домашнє</a>
             <a href="#literature">Література</a>
         </nav>
 
@@ -81,15 +80,15 @@
             <div class="meta-grid">
                 <div class="meta-card">
                     <h4>Навчальна</h4>
-                    <p class="placeholder-note">📝 Заповніть навчальну мету.</p>
+                    <p>Сформувати уявлення про три випадки взаємного розміщення двох прямих у просторі; засвоїти означення паралельних та мимобіжних прямих, теорему про існування прямої, паралельної даній, теорему про перетин площини паралельними прямими, ознаки паралельності та мимобіжності прямих; навчити застосовувати їх до розв'язування задач.</p>
                 </div>
                 <div class="meta-card">
                     <h4>Розвивальна</h4>
-                    <p class="placeholder-note">📝 Заповніть розвивальну мету.</p>
+                    <p>Розвивати просторову уяву, логічне мислення, уміння порівнювати планіметричні та стереометричні факти, виконувати геометричні рисунки та будувати доведення (зокрема методом від супротивного).</p>
                 </div>
                 <div class="meta-card">
                     <h4>Виховна</h4>
-                    <p class="placeholder-note">📝 Заповніть виховну мету.</p>
+                    <p>Виховувати уважність, графічну культуру, наполегливість у розв'язуванні геометричних задач і культуру математичного мовлення та запису.</p>
                 </div>
             </div>
         </section>
@@ -99,55 +98,541 @@
             <ol class="lesson-plan-list">
                 <li>Організаційний момент <span class="time">2 хв</span></li>
                 <li>Актуалізація опорних знань <span class="time">5 хв</span></li>
-                <li>Вивчення нового матеріалу <span class="time">40 хв</span></li>
+                <li>Вивчення нового матеріалу (прямі у просторі; паралельні прямі; мимобіжні прямі) <span class="time">40 хв</span></li>
                 <li>Розв'язування типових вправ <span class="time">25 хв</span></li>
                 <li>Підсумок заняття, рефлексія <span class="time">5 хв</span></li>
                 <li>Домашнє завдання <span class="time">3 хв</span></li>
             </ol>
         </section>
 
-        
-        <section id="theory" class="lesson-section">
+        <section id="theory" class="lesson-section page-break">
             <h2>📖 Теоретичний матеріал</h2>
-            <p class="placeholder-note">📝 Додайте теоретичний матеріал (означення, властивості, формули).</p>
+
+            <h3>1. Прямі у просторі</h3>
+            <p>Як відомо з курсу планіметрії, для двох прямих на площині є лише два випадки взаємного розміщення: вони або перетинаються, або паралельні. Оскільки в просторі існують площини і у цих площинах справджуються планіметричні властивості, то згадані розміщення прямих зберігаються також і у просторі.</p>
+            <p>Проте у просторі можливий ще один випадок розміщення прямих. Розглянемо куб (мал. 2.1). Прямі \(AD\) і \(D_1C_1\) не мають спільних точок і не паралельні. У такому випадку кажуть, що дві прямі не лежать в одній площині, тобто не існує жодної площини, що проходила б через обидві ці прямі.</p>
+
+            <div class="definition">
+                <p><strong>Означення.</strong> Дві прямі, які не лежать в одній площині, називають <strong>мимобіжними</strong>.</p>
+            </div>
+
+            <p>На малюнку 2.1 прямі \(AD\) і \(D_1C_1\) — мимобіжні. Наочне уявлення про мимобіжні прямі дають дві дороги, одна з яких проходить по мосту, а інша — під мостом.</p>
+
+            <div class="figure-block">
+                <svg width="260" height="220" viewBox="0 0 260 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Куб ABCDA1B1C1D1 із виділеними мимобіжними прямими AD та D1C1">
+                    <!-- Невидимі ребра -->
+                    <line x1="90" y1="150" x2="200" y2="150" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+                    <line x1="90" y1="150" x2="90" y2="40" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+                    <!-- Виділена пряма AD (невидиме ребро) -->
+                    <line x1="45" y1="185" x2="90" y2="150" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6,4"/>
+                    <!-- Видимі ребра куба -->
+                    <polygon points="45,75 155,75 155,185 45,185" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+                    <line x1="45" y1="75" x2="90" y2="40" stroke="#1e293b" stroke-width="1.8"/>
+                    <line x1="155" y1="75" x2="200" y2="40" stroke="#1e293b" stroke-width="1.8"/>
+                    <line x1="155" y1="185" x2="200" y2="150" stroke="#1e293b" stroke-width="1.8"/>
+                    <line x1="200" y1="40" x2="200" y2="150" stroke="#1e293b" stroke-width="1.8"/>
+                    <!-- Виділена пряма D1C1 (видиме ребро) -->
+                    <line x1="90" y1="40" x2="200" y2="40" stroke="#dc2626" stroke-width="2.8"/>
+                    <!-- Вершини -->
+                    <circle cx="45" cy="185" r="2.5" fill="#1e293b"/>
+                    <circle cx="155" cy="185" r="2.5" fill="#1e293b"/>
+                    <circle cx="200" cy="150" r="2.5" fill="#1e293b"/>
+                    <circle cx="90" cy="150" r="2.5" fill="#1e293b"/>
+                    <circle cx="45" cy="75" r="2.5" fill="#1e293b"/>
+                    <circle cx="155" cy="75" r="2.5" fill="#1e293b"/>
+                    <circle cx="200" cy="40" r="2.5" fill="#1e293b"/>
+                    <circle cx="90" cy="40" r="2.5" fill="#1e293b"/>
+                    <!-- Підписи -->
+                    <text x="28" y="193" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">A</text>
+                    <text x="160" y="198" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B</text>
+                    <text x="206" y="155" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">C</text>
+                    <text x="73" y="146" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">D</text>
+                    <text x="24" y="77" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">A<tspan dy="4" font-size="10" font-style="normal">1</tspan></text>
+                    <text x="160" y="90" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B<tspan dy="4" font-size="10" font-style="normal">1</tspan></text>
+                    <text x="206" y="42" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">C<tspan dy="4" font-size="10" font-style="normal">1</tspan></text>
+                    <text x="80" y="30" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">D<tspan dy="4" font-size="10" font-style="normal">1</tspan></text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.1.</strong> Куб \(ABCDA_1B_1C_1D_1\): прямі \(AD\) і \(D_1C_1\) — мимобіжні</p>
+            </div>
+
+            <p>Нагадаємо, що планіметрія — це геометрія на площині, а отже, усі фігури належать цій одній площині. Натомість у стереометрії розглядають не одну, а безліч площин, тому фігури можуть належати різним площинам. Отже, означення паралельних прямих у стереометрії порівняно з означенням паралельних прямих на площині потребує уточнення.</p>
+
+            <div class="definition">
+                <p><strong>Означення.</strong> Дві прямі у просторі називають <strong>паралельними</strong>, якщо вони лежать в одній площині і не перетинаються.</p>
+            </div>
+
+            <p>Паралельність прямих \(a\) і \(b\) позначають як і у планіметрії: \(a \parallel b\).</p>
+            <p>Отже, <strong>у просторі є три випадки взаємного розміщення двох прямих</strong>:</p>
+            <ol>
+                <li>прямі лежать в одній площині і мають спільну точку, тобто це <strong>прямі, що перетинаються</strong> (мал. 2.3);</li>
+                <li>прямі лежать в одній площині і не мають спільних точок, тобто це <strong>паралельні прямі</strong> (мал. 2.4);</li>
+                <li>прямі не лежать в одній площині, тобто це <strong>мимобіжні прямі</strong>.</li>
+            </ol>
+
+            <div class="figure-block">
+                <svg width="260" height="150" viewBox="0 0 260 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Прямі a і b перетинаються в площині альфа">
+                    <polygon points="50,30 240,30 200,120 10,120" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <line x1="56" y1="102" x2="188" y2="50" stroke="#2563eb" stroke-width="2.2"/>
+                    <line x1="64" y1="52" x2="180" y2="100" stroke="#dc2626" stroke-width="2.2"/>
+                    <circle cx="122" cy="76" r="3" fill="#1e293b"/>
+                    <text x="192" y="53" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="184" y="106" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">b</text>
+                    <text x="27" y="112" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.3.</strong> Прямі, що перетинаються</p>
+            </div>
+
+            <div class="figure-block">
+                <svg width="260" height="150" viewBox="0 0 260 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Паралельні прямі a і b в площині альфа">
+                    <polygon points="50,30 240,30 200,120 10,120" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <line x1="55" y1="65" x2="205" y2="53" stroke="#2563eb" stroke-width="2.2"/>
+                    <line x1="42" y1="95" x2="192" y2="83" stroke="#2563eb" stroke-width="2.2"/>
+                    <text x="209" y="56" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="196" y="86" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">b</text>
+                    <text x="27" y="112" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.4.</strong> Паралельні прямі (\(a \parallel b\))</p>
+            </div>
+
+            <p>Прикладами всіх випадків розташування прямих можуть бути прямі, по яких перетинаються стіни кімнати між собою та зі стелею й підлогою, або прямі, що містять ребра куба. Так, на малюнку 2.1 прямі \(AB\) і \(BC\) перетинаються в точці \(B\), прямі \(AD\) і \(BC\) — паралельні, прямі \(AD\) і \(D_1C_1\) — мимобіжні.</p>
+
+            <h3 class="page-break">2. Паралельні прямі у просторі</h3>
+            <p>З означення паралельних прямих випливає, що через дві паралельні прямі можна провести площину. Ця площина єдина. Якщо припустити, що через паралельні прямі \(a\) і \(b\) можна провести дві різні площини, то це означатиме, що дві різні площини проведено через пряму \(a\) і деяку точку \(M\) прямої \(b\). А це суперечить теоремі про існування і єдиність площини, що проходить через пряму і точку, що їй не належить. Отже:</p>
+
+            <div class="definition">
+                <p><strong>Через дві паралельні прямі можна провести площину, і до того ж тільки одну.</strong></p>
+            </div>
+
+            <p>Тепер до трьох способів задання площини, розглянутих у попередньому параграфі, можна додати ще один: <strong>площину можна задавати двома паралельними прямими</strong>.</p>
+
+            <p>Як відомо з курсу планіметрії, на площині через точку, яка не лежить на даній прямій, можна провести тільки одну пряму, паралельну даній (аксіома паралельності прямих на площині). Така сама властивість справджується і у просторі.</p>
+
+            <div class="definition">
+                <p><strong>Теорема 1 (про існування прямої, паралельної даній).</strong> Через будь-яку точку простору, що не лежить на даній прямій, можна провести пряму, паралельну даній, і до того ж тільки одну.</p>
+            </div>
+
+            <p><strong>Доведення.</strong> Розглянемо пряму \(a\) і точку \(M\), що їй не належить (мал. 2.5). Через пряму \(a\) і точку \(M\) можна провести єдину площину, яку позначимо через \(\alpha\). У площині \(\alpha\) має місце аксіома паралельності прямих, тобто через точку \(M\) можна провести єдину пряму \(b\), паралельну прямій \(a\). Отже, у просторі через точку \(M\), яка не лежить на даній прямій \(a\), можна провести єдину пряму, паралельну прямій \(a\). \(\blacksquare\)</p>
+
+            <div class="figure-block">
+                <svg width="260" height="150" viewBox="0 0 260 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Через точку M поза прямою a у площині альфа проведено єдину пряму b паралельну a">
+                    <polygon points="50,30 240,30 200,120 10,120" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <line x1="55" y1="65" x2="205" y2="53" stroke="#dc2626" stroke-width="2.2"/>
+                    <line x1="42" y1="95" x2="192" y2="83" stroke="#2563eb" stroke-width="2.2"/>
+                    <circle cx="122.5" cy="59.6" r="3.2" fill="#1e293b"/>
+                    <text x="116" y="49" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">M</text>
+                    <text x="209" y="56" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">b</text>
+                    <text x="196" y="86" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="27" y="112" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.5.</strong> До теореми 1</p>
+            </div>
+
+            <p class="page-break">Сформулюємо і доведемо властивість паралельних прямих.</p>
+
+            <div class="definition">
+                <p><strong>Теорема 2 (про перетин площини паралельними прямими).</strong> Якщо одна з двох паралельних прямих перетинає площину, то і друга пряма перетинає цю площину.</p>
+            </div>
+
+            <p><strong>Доведення.</strong> Розглянемо паралельні прямі \(a\) і \(b\). Нехай пряма \(a\) перетинає площину \(\alpha\) у точці \(M\) (мал. 2.6). Доведемо, що пряма \(b\) також перетинає площину \(\alpha\), тобто має з нею одну спільну точку.</p>
+            <p>1) Оскільки \(a \parallel b\), то через ці прямі можна провести площину \(\beta\). Оскільки \(\alpha\) і \(\beta\) мають спільну точку — точку \(M\), то вони перетинаються по прямій. Позначимо цю пряму через \(c\) (мал. 2.7). Вона належить площині \(\beta\) і перетинає пряму \(a\) у точці \(M\), тому вона перетинає і пряму \(b\), паралельну \(a\), у деякій точці \(N\). Оскільки \(N \in c\), \(c \subset \alpha\), то \(N \in \alpha\). Отже, точка \(N\) — спільна точка прямої \(b\) і площини \(\alpha\).</p>
+            <p>2) Доведемо, що пряма \(b\) не має з площиною \(\alpha\) інших спільних точок. Припустимо, що пряма \(b\) має з площиною \(\alpha\) ще одну спільну точку. Тоді дві точки прямої \(b\) належать площині \(\alpha\), а тому вся пряма належить площині \(\alpha\). Оскільки пряма \(b\) належить площині \(\beta\), то пряма \(b\) є прямою перетину площин \(\alpha\) і \(\beta\), тобто збігається з прямою \(c\). Це неможливо, оскільки \(c\) перетинає \(a\), а за умовою \(b \parallel a\). Отже, наше припущення хибне, тому пряма \(b\) має з площиною \(\alpha\) одну спільну точку — точку \(N\). \(\blacksquare\)</p>
+
+            <div class="figure-block">
+                <svg width="260" height="195" viewBox="0 0 260 195" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Паралельні прямі a і b, пряма a перетинає площину альфа в точці M">
+                    <polygon points="55,90 245,90 205,155 15,155" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <!-- Пряма a -->
+                    <line x1="125" y1="22" x2="105" y2="122" stroke="#2563eb" stroke-width="2.2"/>
+                    <line x1="105" y1="122" x2="98.4" y2="155" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,4"/>
+                    <line x1="98.4" y1="155" x2="93.4" y2="180" stroke="#2563eb" stroke-width="2.2"/>
+                    <!-- Пряма b паралельна a -->
+                    <line x1="195" y1="22" x2="175" y2="122" stroke="#dc2626" stroke-width="2.2"/>
+                    <line x1="175" y1="122" x2="168.4" y2="155" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+                    <line x1="168.4" y1="155" x2="163.4" y2="180" stroke="#dc2626" stroke-width="2.2"/>
+                    <!-- Точка M -->
+                    <circle cx="105" cy="122" r="3.2" fill="#1e293b"/>
+                    <text x="86" y="122" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">M</text>
+                    <text x="131" y="34" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="201" y="34" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">b</text>
+                    <text x="30" y="147" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.6.</strong> Умова теореми 2</p>
+            </div>
+
+            <div class="figure-block">
+                <svg width="280" height="205" viewBox="0 0 280 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Площини альфа і бета перетинаються по прямій c, паралельні прямі a і b лежать у бета і перетинають c у точках M і N">
+                    <!-- Горизонтальна площина альфа -->
+                    <polygon points="55,95 265,95 225,165 15,165" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <!-- Площина бета (верхня видима частина) -->
+                    <polygon points="90,35 226,35 207,130 71,130" fill="#fef3c7" fill-opacity="0.6" stroke="#b45309" stroke-width="1.5"/>
+                    <!-- Площина бета (невидима під альфа) -->
+                    <line x1="71" y1="130" x2="64" y2="165" stroke="#b45309" stroke-width="1.4" stroke-dasharray="5,4"/>
+                    <line x1="207" y1="130" x2="200" y2="165" stroke="#b45309" stroke-width="1.4" stroke-dasharray="5,4"/>
+                    <!-- Площина бета (видима нижче альфа) -->
+                    <polyline points="64,165 59,190 195,190 200,165" fill="#fef3c7" fill-opacity="0.45" stroke="#b45309" stroke-width="1.5"/>
+                    <!-- Пряма перетину c -->
+                    <line x1="48" y1="130" x2="235" y2="130" stroke="#0f766e" stroke-width="2"/>
+                    <!-- Пряма a -->
+                    <line x1="129" y1="35" x2="110" y2="130" stroke="#2563eb" stroke-width="2.2"/>
+                    <line x1="110" y1="130" x2="103" y2="165" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,4"/>
+                    <line x1="103" y1="165" x2="98" y2="190" stroke="#2563eb" stroke-width="2.2"/>
+                    <!-- Пряма b -->
+                    <line x1="194" y1="35" x2="175" y2="130" stroke="#dc2626" stroke-width="2.2"/>
+                    <line x1="175" y1="130" x2="168" y2="165" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+                    <line x1="168" y1="165" x2="163" y2="190" stroke="#dc2626" stroke-width="2.2"/>
+                    <!-- Точки M і N -->
+                    <circle cx="110" cy="130" r="3.2" fill="#1e293b"/>
+                    <circle cx="175" cy="130" r="3.2" fill="#1e293b"/>
+                    <!-- Підписи -->
+                    <text x="95" y="145" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">M</text>
+                    <text x="179" y="145" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">N</text>
+                    <text x="134" y="50" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="198" y="50" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">b</text>
+                    <text x="237" y="128" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#0f766e">c</text>
+                    <text x="28" y="157" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                    <text x="96" y="53" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#b45309">β</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.7.</strong> Доведення теореми 2</p>
+            </div>
+
+            <p class="page-break">З курсу планіметрії нам відомо, що на площині дві прямі, які паралельні третій прямій, паралельні між собою. Ця властивість справджується і у просторі.</p>
+
+            <div class="definition">
+                <p><strong>Теорема 3 (ознака паралельності прямих).</strong> Дві прямі, паралельні третій прямій, паралельні між собою.</p>
+            </div>
+
+            <p><strong>Доведення.</strong> Нехай \(a \parallel c\) і \(b \parallel c\). Доведемо, що \(a \parallel b\).</p>
+            <p>1) Позначимо точку \(N\) на прямій \(b\) та проведемо через пряму \(a\) і точку \(N\) площину \(\alpha\) (мал. 2.8). Доведемо, що \(b \subset \alpha\).</p>
+            <p>Припустимо, що пряма \(b\) перетинає площину \(\alpha\) (в точці \(N\)). Тоді за попередньою теоремою площину \(\alpha\) також перетинає і пряма \(c\), яка паралельна прямій \(b\). Оскільки \(a \parallel c\) і \(c\) перетинає \(\alpha\), то за попередньою теоремою пряма \(a\) перетинає \(\alpha\). Але це неможливо, оскільки \(a \subset \alpha\). Отже, наше припущення хибне, тому \(b \subset \alpha\).</p>
+            <p>2) Припустимо, що \(a\) і \(b\) перетинаються в деякій точці. Тоді через цю точку проходять дві прямі, \(a\) і \(b\), паралельні прямій \(c\), що суперечить теоремі про існування прямої, паралельної даній.</p>
+            <p>Отже, прямі \(a\) і \(b\) лежать в одній площині і не перетинаються. Тому вони паралельні. \(\blacksquare\)</p>
+
+            <div class="figure-block">
+                <svg width="280" height="185" viewBox="0 0 280 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пряма a лежить у площині альфа, пряма b проходить через точку N у площині альфа, пряма c паралельна a і b поза площиною">
+                    <polygon points="55,85 260,85 220,165 15,165" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <!-- Пряма c над площиною -->
+                    <line x1="60" y1="42" x2="220" y2="27" stroke="#0f766e" stroke-width="2.2"/>
+                    <!-- Пряма b у площині альфа через точку N -->
+                    <line x1="58" y1="115.5" x2="218" y2="100.5" stroke="#dc2626" stroke-width="2.2"/>
+                    <!-- Пряма a у площині альфа -->
+                    <line x1="48" y1="145" x2="208" y2="130" stroke="#2563eb" stroke-width="2.2"/>
+                    <!-- Точка N -->
+                    <circle cx="138" cy="108" r="3.2" fill="#1e293b"/>
+                    <text x="132" y="98" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">N</text>
+                    <text x="225" y="30" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#0f766e">c</text>
+                    <text x="223" y="104" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">b</text>
+                    <text x="213" y="134" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="30" y="156" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.8.</strong> До теореми 3</p>
+            </div>
+
+            <div class="example-box">
+                <p><strong>Зауваження.</strong> Паралельними бувають не лише прямі, а й промені та відрізки. Відрізки або промені називають паралельними, якщо вони лежать на паралельних прямих.</p>
+            </div>
+
+            <h3 class="page-break">3. Мимобіжні прямі</h3>
+            <p>Доведемо теорему, що є ознакою мимобіжності прямих.</p>
+
+            <div class="definition">
+                <p><strong>Теорема 4 (ознака мимобіжності прямих).</strong> Якщо одна з двох прямих лежить у деякій площині, а друга пряма перетинає цю площину в точці, що не належить першій прямій, то ці прямі — мимобіжні.</p>
+            </div>
+
+            <p><strong>Доведення.</strong> Нехай пряма \(AB\) належить площині \(\alpha\), а пряма \(CD\) перетинає цю площину в точці \(C\) (мал. 2.11). Доведемо, що прямі \(AB\) і \(CD\) — мимобіжні.</p>
+            <p>Припустимо, що прямі \(AB\) і \(CD\) не є мимобіжними, тобто лежать у деякій площині \(\beta\). Тоді площина \(\beta\) визначається прямою \(AB\) і точкою \(C\), яка не належить цій прямій. Але така площина, що проходить через пряму \(AB\) і точку \(C\), вже існує — це площина \(\alpha\). А оскільки така площина єдина, то \(\beta\) збігається з \(\alpha\). Проте це неможливо, адже пряма \(CD\), за умовою, не належить площині \(\alpha\). Прийшли до протиріччя з умовою, бо наше припущення є хибним. Отже, прямі \(AB\) і \(CD\) — мимобіжні. \(\blacksquare\)</p>
+
+            <div class="figure-block">
+                <svg width="260" height="190" viewBox="0 0 260 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пряма AB лежить у площині альфа, пряма CD перетинає площину в точці C, що не належить AB">
+                    <polygon points="50,80 245,80 205,155 10,155" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <!-- Пряма AB у площині альфа -->
+                    <line x1="38" y1="132" x2="198" y2="120" stroke="#2563eb" stroke-width="2.2"/>
+                    <circle cx="65" cy="130" r="3" fill="#1e293b"/>
+                    <circle cx="165" cy="122.5" r="3" fill="#1e293b"/>
+                    <!-- Пряма CD перетинає альфа в точці C -->
+                    <line x1="145" y1="23" x2="130" y2="98" stroke="#dc2626" stroke-width="2.2"/>
+                    <line x1="130" y1="98" x2="118.6" y2="155" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+                    <line x1="118.6" y1="155" x2="114.6" y2="175" stroke="#dc2626" stroke-width="2.2"/>
+                    <circle cx="130" cy="98" r="3.2" fill="#1e293b"/>
+                    <circle cx="142" cy="38" r="3" fill="#1e293b"/>
+                    <!-- Підписи -->
+                    <text x="58" y="146" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">A</text>
+                    <text x="163" y="139" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B</text>
+                    <text x="136" y="103" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">C</text>
+                    <text x="148" y="42" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">D</text>
+                    <text x="27" y="147" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.11.</strong> Ознака мимобіжності прямих</p>
+            </div>
+
+            <div class="example-box">
+                <p><strong>Зауваження.</strong> Якщо одна з двох прямих лежить у площині \(\alpha\), а друга не лежить у цій площині, то ці прямі не обов'язково мимобіжні. На малюнку 2.12: \(a \subset \alpha\), \(b \not\subset \alpha\), \(c \not\subset \alpha\), але \(a\) і \(b\) — не є мимобіжними (вони паралельні), також \(a\) і \(c\) — не є мимобіжними (вони перетинаються).</p>
+            </div>
+
+            <div class="figure-block">
+                <svg width="280" height="190" viewBox="0 0 280 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Пряма a лежить у площині альфа, пряма b паралельна a поза площиною, пряма c перетинає a">
+                    <polygon points="55,90 265,90 225,165 15,165" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                    <!-- Пряма a у площині альфа -->
+                    <line x1="48" y1="136" x2="212" y2="122" stroke="#2563eb" stroke-width="2.2"/>
+                    <!-- Пряма b паралельна a поза площиною -->
+                    <line x1="58" y1="42" x2="222" y2="28" stroke="#0f766e" stroke-width="2.2"/>
+                    <!-- Пряма c перетинає a в точці (121.8, 129.7) -->
+                    <line x1="142" y1="49" x2="121.8" y2="129.7" stroke="#dc2626" stroke-width="2.2"/>
+                    <line x1="121.8" y1="129.7" x2="113" y2="165" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+                    <line x1="113" y1="165" x2="108" y2="185" stroke="#dc2626" stroke-width="2.2"/>
+                    <circle cx="121.8" cy="129.7" r="3" fill="#1e293b"/>
+                    <!-- Підписи -->
+                    <text x="217" y="126" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#2563eb">a</text>
+                    <text x="227" y="32" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#0f766e">b</text>
+                    <text x="148" y="55" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">c</text>
+                    <text x="30" y="156" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                </svg>
+                <p class="figure-caption"><strong>Мал. 2.12.</strong> Прямі \(a\) і \(b\) паралельні; прямі \(a\) і \(c\) перетинаються</p>
+            </div>
         </section>
 
-        <section id="examples" class="lesson-section">
+        <section id="examples" class="lesson-section page-break">
             <h2>💡 Розібрані приклади</h2>
-            <p class="placeholder-note">📝 Додайте розібрані приклади у блоках <code>&lt;div class="example-box"&gt;</code>.</p>
+
+            <div class="example-box">
+                <p><strong>Приклад 1 (Задача 1).</strong> Довести, що всі паралельні прямі, які перетинають дану пряму, лежать в одній площині.</p>
+                <div class="figure-block">
+                    <svg width="280" height="170" viewBox="0 0 280 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Паралельні прямі a1, a2, a3 перетинають пряму m у площині альфа">
+                        <polygon points="55,45 265,45 225,150 15,150" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                        <!-- Пряма m -->
+                        <line x1="40" y1="118" x2="230" y2="88" stroke="#dc2626" stroke-width="2.2"/>
+                        <!-- Паралельні прямі a1, a2, a3 -->
+                        <line x1="65.5" y1="79.5" x2="90.5" y2="144.5" stroke="#2563eb" stroke-width="2"/>
+                        <line x1="122.5" y1="70.5" x2="147.5" y2="135.5" stroke="#2563eb" stroke-width="2"/>
+                        <line x1="179.5" y1="61.5" x2="204.5" y2="126.5" stroke="#2563eb" stroke-width="2"/>
+                        <!-- Точки перетину -->
+                        <circle cx="78" cy="112" r="3" fill="#1e293b"/>
+                        <circle cx="135" cy="103" r="3" fill="#1e293b"/>
+                        <circle cx="192" cy="94" r="3" fill="#1e293b"/>
+                        <!-- Підписи -->
+                        <text x="53" y="76" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#2563eb">a<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                        <text x="110" y="67" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#2563eb">a<tspan dy="3" font-size="10" font-style="normal">2</tspan></text>
+                        <text x="167" y="58" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#2563eb">a<tspan dy="3" font-size="10" font-style="normal">3</tspan></text>
+                        <text x="234" y="92" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#dc2626">m</text>
+                        <text x="58" y="128" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                        <text x="115" y="119" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A<tspan dy="3" font-size="10" font-style="normal">2</tspan></text>
+                        <text x="172" y="110" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A<tspan dy="3" font-size="10" font-style="normal">3</tspan></text>
+                        <text x="28" y="143" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                    </svg>
+                    <p class="figure-caption"><strong>Мал. 2.9.</strong> До задачі 1</p>
+                </div>
+                <details>
+                    <summary><strong>Доведення:</strong></summary>
+                    <p>1) Нехай паралельні прямі \(a_1\) і \(a_2\) перетинають пряму \(m\) в точках \(A_1\) і \(A_2\) відповідно (мал. 2.9). Проведемо через прямі \(a_1\) і \(a_2\) площину \(\alpha\). Оскільки \(A_1 \in \alpha\) і \(A_2 \in \alpha\), то \(m \subset \alpha\).</p>
+                    <p>2) Проведемо пряму \(a_3\), яка паралельна \(a_1\) і \(a_2\) і перетинає пряму \(m\) у точці \(A_3\). Доведемо, що \(a_3 \subset \alpha\). Припустимо, що пряма \(a_3\) має з площиною \(\alpha\) лише одну спільну точку — \(A_3\), тобто що пряма \(a_3\) перетинає площину \(\alpha\). Оскільки \(a_1 \parallel a_3\) і пряма \(a_3\) перетинає \(\alpha\), то за теоремою про перетин площини паралельними прямими отримаємо, що пряма \(a_1\) перетинає площину \(\alpha\). Але це суперечить тому, що пряма \(a_1\) належить \(\alpha\). Отже, наше припущення хибне, тому \(a_3 \subset \alpha\).</p>
+                    <p>3) Оскільки \(a_3\) — довільна пряма, яка паралельна прямим \(a_1\) і \(a_2\) і перетинає пряму \(m\), то всі паралельні прямі, які перетинають дану пряму, лежать в одній площині, а саме — в площині \(\alpha\).</p>
+                </details>
+            </div>
+
+            <div class="example-box page-break">
+                <p><strong>Приклад 2 (Задача 2).</strong> Через кінець \(A\) відрізка \(AB\) проведено площину \(\alpha\). Через кінець \(B\) і точку \(M\) цього відрізка проведено паралельні прямі, які перетинають площину \(\alpha\) в точках \(B_1\) і \(M_1\) відповідно (мал. 2.10). Знайти довжину відрізка \(MM_1\), якщо \(BB_1 = 15\text{ см}\) і \(BM : MA = 1 : 2\).</p>
+                <div class="figure-block">
+                    <svg width="280" height="190" viewBox="0 0 280 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Відрізок AB, через кінець A проведено площину альфа, через B і M проведено паралельні прямі BB1 і MM1">
+                        <polygon points="55,105 265,105 225,175 15,175" fill="#eef4ff" stroke="#334155" stroke-width="1.6"/>
+                        <!-- Пряма AB1 у площині альфа -->
+                        <line x1="55" y1="148" x2="200" y2="140" stroke="#334155" stroke-width="1.8"/>
+                        <!-- Відрізок AB -->
+                        <line x1="55" y1="148" x2="215" y2="28" stroke="#1e293b" stroke-width="2.2"/>
+                        <!-- Паралельні прямі MM1 і BB1 -->
+                        <line x1="164" y1="51" x2="151.7" y2="142.7" stroke="#2563eb" stroke-width="2.2"/>
+                        <line x1="151.7" y1="142.7" x2="147.4" y2="175" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,4"/>
+                        <line x1="217.3" y1="11" x2="200" y2="140" stroke="#2563eb" stroke-width="2.2"/>
+                        <line x1="200" y1="140" x2="195.3" y2="175" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,4"/>
+                        <!-- Точки -->
+                        <circle cx="55" cy="148" r="3" fill="#1e293b"/>
+                        <circle cx="215" cy="28" r="3" fill="#1e293b"/>
+                        <circle cx="161.7" cy="68" r="3" fill="#1e293b"/>
+                        <circle cx="200" cy="140" r="3" fill="#1e293b"/>
+                        <circle cx="151.7" cy="142.7" r="3" fill="#1e293b"/>
+                        <!-- Підписи -->
+                        <text x="41" y="156" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">A</text>
+                        <text x="222" y="32" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B</text>
+                        <text x="142" y="65" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">M</text>
+                        <text x="206" y="148" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B<tspan dy="4" font-size="10" font-style="normal">1</tspan></text>
+                        <text x="155" y="158" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">M<tspan dy="4" font-size="10" font-style="normal">1</tspan></text>
+                        <text x="27" y="168" font-family="Open Sans, sans-serif" font-size="15" font-style="italic" fill="#334155">α</text>
+                    </svg>
+                    <p class="figure-caption"><strong>Мал. 2.10.</strong> До задачі 2</p>
+                </div>
+                <details>
+                    <summary><strong>Розв'язання:</strong></summary>
+                    <p>1) Оскільки \(BB_1 \parallel MM_1\), то через прямі \(BB_1\) і \(MM_1\) можна провести площину, назвемо її \(\beta\).</p>
+                    <p>2) Площини \(\alpha\) і \(\beta\) перетинаються по прямій \(B_1M_1\), тобто \(\alpha \cap \beta = B_1M_1\). Оскільки \(B \in \beta\), \(M \in \beta\), то \(AB \subset \beta\). Отже, \(A \in \alpha\), \(A \in \beta\), \(\alpha \cap \beta = B_1M_1\), тому \(A \in B_1M_1\).</p>
+                    <p>3) Розглянемо \(\triangle AMM_1\) і \(\triangle ABB_1\), у яких кут \(A\) — спільний, \(\angle ABB_1 = \angle AMM_1\) (як відповідні кути при паралельних прямих \(BB_1\) і \(MM_1\) та січній \(AB\)). Тоді \(\triangle AMM_1 \sim \triangle ABB_1\) (за двома кутами), тому
+                    \[
+                    \frac{MM_1}{BB_1} = \frac{AM}{AB}.
+                    \]</p>
+                    <p>4) Оскільки \(BM : MA = 1 : 2\), то \(BM = x\text{ (см)}\), \(MA = 2x\text{ (см)}\). Тоді \(AB = BM + MA = x + 2x = 3x\text{ (см)}\).</p>
+                    <p>Маємо: \(\frac{MM_1}{15} = \frac{2x}{3x}\), звідки \(MM_1 = 10\text{ (см)}\).</p>
+                    <p><em>Відповідь:</em> \(10\text{ см}\).</p>
+                </details>
+            </div>
+
+            <div class="example-box page-break">
+                <p><strong>Приклад 3 (Задача 3).</strong> Точка \(P\) не лежить у площині трикутника \(ABC\), \(CM\) — медіана цього трикутника (мал. 2.13). Яке взаємне розміщення прямих \(CM\) і \(AP\)?</p>
+                <div class="figure-block">
+                    <svg width="260" height="190" viewBox="0 0 260 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Точка P поза площиною трикутника ABC, медіана CM і пряма AP мимобіжні">
+                        <!-- Трикутник ABC -->
+                        <polygon points="35,155 165,168 225,118" fill="#eef4ff" stroke="#1e293b" stroke-width="1.8"/>
+                        <!-- Медіана CM -->
+                        <line x1="225" y1="118" x2="100" y2="161.5" stroke="#2563eb" stroke-width="2.2"/>
+                        <!-- Позначки рівності AM = MB -->
+                        <line x1="67" y1="154" x2="68" y2="163" stroke="#1e293b" stroke-width="1.4"/>
+                        <line x1="132" y1="160" x2="133" y2="169" stroke="#1e293b" stroke-width="1.4"/>
+                        <!-- Пряма/відрізок AP -->
+                        <line x1="35" y1="155" x2="115" y2="28" stroke="#dc2626" stroke-width="2.4"/>
+                        <!-- Точки -->
+                        <circle cx="35" cy="155" r="3" fill="#1e293b"/>
+                        <circle cx="165" cy="168" r="3" fill="#1e293b"/>
+                        <circle cx="225" cy="118" r="3" fill="#1e293b"/>
+                        <circle cx="100" cy="161.5" r="3" fill="#1e293b"/>
+                        <circle cx="115" cy="28" r="3.2" fill="#1e293b"/>
+                        <!-- Підписи -->
+                        <text x="19" y="160" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">A</text>
+                        <text x="169" y="178" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B</text>
+                        <text x="231" y="122" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">C</text>
+                        <text x="94" y="179" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">M</text>
+                        <text x="122" y="33" font-family="Open Sans, sans-serif" font-size="14" font-style="italic" fill="#1e293b">P</text>
+                    </svg>
+                    <p class="figure-caption"><strong>Мал. 2.13.</strong> До задачі 3</p>
+                </div>
+                <details>
+                    <summary><strong>Розв'язання:</strong></summary>
+                    <p>Оскільки \(CM \subset (ABC)\), \(AP \cap (ABC) = A\), \(A \notin CM\), то прямі \(CM\) і \(AP\) — мимобіжні (за ознакою мимобіжності прямих).</p>
+                    <p><em>Відповідь:</em> прямі мимобіжні.</p>
+                </details>
+            </div>
+
+            <div class="example-box page-break">
+                <p><strong>Приклад 4 (Задача 4).</strong> Прямі \(AB\) і \(CD\) — мимобіжні. Довести, що прямі \(AD\) і \(BC\) також мимобіжні.</p>
+                <p><em>Примітка:</em> для доведення мимобіжності прямих часто використовують метод від супротивного.</p>
+                <details>
+                    <summary><strong>Доведення:</strong></summary>
+                    <p>1) Припустимо, що прямі \(AD\) і \(BC\) не є мимобіжними, тобто або паралельні, або перетинаються.</p>
+                    <p>2) Тоді в кожному із цих двох випадків через прямі \(AD\) і \(BC\) можна провести площину, і тому всі чотири точки \(A, B, C, D\) будуть належати цій площині, тобто прямі \(AB\) і \(CD\) не будуть мимобіжними, що суперечить умові задачі.</p>
+                    <p>3) Отже, наше припущення про те, що прямі \(AD\) і \(BC\) не є мимобіжними, хибне, а тому прямі \(AD\) і \(BC\) — мимобіжні.</p>
+                </details>
+            </div>
         </section>
-        
 
-        
-
-        <section id="tasks" class="lesson-section">
-            <h2>✏️ </h2>
+        <section id="tasks" class="lesson-section page-break">
+            <h2>✏️ Завдання для практичної роботи</h2>
             <ol class="tasks-list">
-                <li>Завдання 1</li>
-                <li>Завдання 2</li>
-                <li>Завдання 3</li>
+                <li>
+                    <p><strong>(Впр. 2.1).</strong> На малюнку 2.14 зображено куб \(ABCDA_1B_1C_1D_1\). Яким є взаємне розміщення прямих:</p>
+                    <p>1) \(AB\) і \(AB_1\); &nbsp; 2) \(AD\) і \(BC\); &nbsp; 3) \(AD_1\) і \(BC\); &nbsp; 4) \(DD_1\) і \(CC_1\); &nbsp; 5) \(A_1D_1\) і \(B_1A_1\); &nbsp; 6) \(D_1C_1\) і \(BC\)?</p>
+                    <div class="figure-block">
+                        <svg width="240" height="205" viewBox="0 0 240 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Куб ABCDA1B1C1D1 до вправи 2.1">
+                            <line x1="85" y1="140" x2="190" y2="140" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <line x1="85" y1="140" x2="85" y2="35" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <line x1="40" y1="175" x2="85" y2="140" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <polygon points="40,70 145,70 145,175 40,175" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="40" y1="70" x2="85" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="145" y1="70" x2="190" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="145" y1="175" x2="190" y2="140" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="85" y1="35" x2="190" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="190" y1="35" x2="190" y2="140" stroke="#1e293b" stroke-width="1.8"/>
+                            <text x="24" y="182" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A</text>
+                            <text x="150" y="187" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">B</text>
+                            <text x="196" y="145" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">C</text>
+                            <text x="69" y="137" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">D</text>
+                            <text x="20" y="72" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="150" y="83" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">B<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="196" y="38" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">C<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="76" y="26" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">D<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                        </svg>
+                        <p class="figure-caption"><strong>Мал. 2.14.</strong> До вправи 2.1</p>
+                    </div>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.3, усно).</strong> Скільки різних площин можна провести:</p>
+                    <p>1) через дві прямі, що перетинаються; &nbsp; 2) через дві паралельні прямі; &nbsp; 3) через дві мимобіжні прямі?</p>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.7).</strong> Пряма \(MN\), що не лежить у площині ромба \(ABCD\), паралельна стороні \(AB\) цього ромба. З'ясуйте взаємне розміщення прямих: 1) \(MN\) і \(CD\); 2) \(AM\) і \(CD\). Відповідь обґрунтуйте.</p>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.11).</strong> Точки \(A, B, C\) і \(D\) не лежать в одній площині. Чи можуть прямі \(AB\) і \(CD\): 1) бути паралельними; 2) перетинатися; 3) бути мимобіжними? Відповідь обґрунтуйте.</p>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.13).</strong> Через кінці \(A, B\) і середину \(M\) відрізка \(AB\) проведено паралельні прямі, які перетинають деяку площину \(\alpha\) в точках \(A_1, B_1\) і \(M_1\) відповідно. Знайдіть довжину відрізка \(MM_1\), якщо відрізок \(AB\) не перетинає площину \(\alpha\) і \(AA_1 = 8\text{ см}\), \(BB_1 = 4\text{ см}\).</p>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.15).</strong> Прямі \(a\) і \(b\) — паралельні. Пряма \(c\) перетинає пряму \(a\) і не перетинає пряму \(b\). Доведіть, що прямі \(b\) і \(c\) — мимобіжні.</p>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.17).</strong> Пряма \(n\), яка не лежить у площині трикутника \(ABC\), перетинає його сторону \(BC\) в точці \(K\).</p>
+                    <p>1) Чи може пряма \(n\) перетинати сторону \(AB\)? Відповідь обґрунтуйте.</p>
+                    <p>2) Яким є взаємне розміщення прямих \(n\) і \(AC\)?</p>
+                </li>
+                <li class="page-break">
+                    <p><strong>(Впр. 2.19, усно).</strong> У кубі \(ABCDA_1B_1C_1D_1\) точка \(K\) — середина \(AB\), точка \(L\) — середина \(AA_1\) (мал. 2.16). Яким є взаємне розміщення прямих:</p>
+                    <p>1) \(AB\) і \(KL\); &nbsp; 2) \(BB_1\) і \(KL\); &nbsp; 3) \(A_1D_1\) і \(KL\); &nbsp; 4) \(C_1A_1\) і \(AB\); &nbsp; 5) \(A_1C_1\) і \(BB_1\);</p>
+                    <p>6) \(A_1C_1\) і \(A_1D_1\); &nbsp; 7) \(C_1B\) і \(AB\); &nbsp; 8) \(C_1B\) і \(BB_1\); &nbsp; 9) \(C_1B\) і \(A_1D_1\); &nbsp; 10) \(KL\) і \(A_1B\)?</p>
+                    <div class="figure-block">
+                        <svg width="240" height="205" viewBox="0 0 240 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Куб ABCDA1B1C1D1 із серединами K ребра AB та L ребра AA1">
+                            <line x1="85" y1="140" x2="190" y2="140" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <line x1="85" y1="140" x2="85" y2="35" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <line x1="40" y1="175" x2="85" y2="140" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <polygon points="40,70 145,70 145,175 40,175" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="40" y1="70" x2="85" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="145" y1="70" x2="190" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="145" y1="175" x2="190" y2="140" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="85" y1="35" x2="190" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+                            <line x1="190" y1="35" x2="190" y2="140" stroke="#1e293b" stroke-width="1.8"/>
+                            <!-- Відрізок KL -->
+                            <line x1="40" y1="122.5" x2="92.5" y2="175" stroke="#2563eb" stroke-width="2.2"/>
+                            <circle cx="40" cy="122.5" r="3" fill="#2563eb"/>
+                            <circle cx="92.5" cy="175" r="3" fill="#2563eb"/>
+                            <!-- Підписи -->
+                            <text x="24" y="182" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A</text>
+                            <text x="150" y="187" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">B</text>
+                            <text x="196" y="145" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">C</text>
+                            <text x="69" y="137" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">D</text>
+                            <text x="20" y="72" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="150" y="83" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">B<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="196" y="38" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">C<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="76" y="26" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#1e293b">D<tspan dy="3" font-size="10" font-style="normal">1</tspan></text>
+                            <text x="24" y="127" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#2563eb">L</text>
+                            <text x="89" y="191" font-family="Open Sans, sans-serif" font-size="13" font-style="italic" fill="#2563eb">K</text>
+                        </svg>
+                        <p class="figure-caption"><strong>Мал. 2.16.</strong> До вправи 2.19</p>
+                    </div>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.29).</strong> Через кінець \(C\) відрізка \(CD\) проведено площину \(\alpha\). Через кінець \(D\) і точку \(A\) цього відрізка проведено паралельні прямі, що перетинають площину \(\alpha\) в точках \(D_1\) і \(A_1\) відповідно. Знайдіть довжину відрізка \(AA_1\), якщо \(DD_1 = 12\text{ см}\) і \(CA : AD = 3 : 1\).</p>
+                </li>
+                <li>
+                    <p><strong>(Впр. 2.33).</strong> \(ABCD\) — паралелограм, \(P_{ABCD} = 40\text{ см}\), точка \(N\) не належить площині паралелограма. Точки \(A_1, B_1, C_1, D_1\) — середини відрізків \(NA, NB, NC\) і \(ND\) відповідно. Знайдіть \(P_{A_1B_1C_1D_1}\).</p>
+                </li>
             </ol>
         </section>
 
-        <section id="homework" class="lesson-section">
-            <h2></h2>
+        <section id="homework" class="lesson-section page-break">
+            <h2>🏠 Домашнє завдання</h2>
             <div class="homework-box">
-                <p class="placeholder-note">📝 Заповніть вміст.</p>
+                <p>1. Опрацювати § 2 підручника «Взаємне розміщення прямих у просторі» (Істер О. С., с. 237–242), вивчити означення, теореми 1–4 та дати відповіді на контрольні запитання (с. 242).</p>
+                <p>2. Виконати письмово вправи (с. 243–246):</p>
+                <ul class="def-list">
+                    <li>№ 2.2 (усно / короткий запис)</li>
+                    <li>№ 2.14</li>
+                    <li>№ 2.16</li>
+                    <li>№ 2.18</li>
+                    <li>№ 2.30</li>
+                </ul>
+                <p>3. <em>Додатково (високий рівень):</em> виконати вправу № 2.34 (с. 246).</p>
             </div>
         </section>
 
         <section id="literature" class="lesson-section">
             <h2>📚 Література</h2>
             <ul class="lit-list-lesson">
-                
-                <li>Мерзляк А. Г., Номіровський Д. А., Полонський В. Б., Якір М. С. Математика : алгебра і початки аналізу та геометрія : рівень стандарту : підручник для 10 класу ЗЗСО. Харків : Гімназія, 2018.</li>
-                
-
                 <li>Істер О. С. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10 кл. Київ : Генеза, 2018. 384 с.</li>
-                
-
+                <li>Мерзляк А. Г., Номіровський Д. А., Полонський В. Б., Якір М. С. Математика : алгебра і початки аналізу та геометрія : рівень стандарту : підручник для 10 класу ЗЗСО. Харків : Гімназія, 2018.</li>
                 <li>Бевз Г. П., Бевз В. Г. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10 кл. Київ : Освіта, 2018. 288 с.</li>
-                
             </ul>
         </section>
 
