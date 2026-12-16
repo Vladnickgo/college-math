@@ -70,9 +70,8 @@
             <a href="#plan">План</a>
             <a href="#theory">Теорія</a>
             <a href="#examples">Приклади</a>
-            
-            <a href="#tasks"></a>
-            <a href="#homework"></a>
+            <a href="#tasks">Завдання</a>
+            <a href="#homework">Домашнє</a>
             <a href="#literature">Література</a>
         </nav>
 
@@ -81,15 +80,15 @@
             <div class="meta-grid">
                 <div class="meta-card">
                     <h4>Навчальна</h4>
-                    <p class="placeholder-note">📝 Заповніть навчальну мету.</p>
+                    <p>Розглянути випадки взаємного розміщення прямої і площини у просторі; ввести означення паралельних прямої і площини; сформулювати й довести ознаку паралельності прямої і площини, обернену теорему та наслідок із неї; навчити застосовувати вивчені теореми до розв'язування задач на доведення й обчислення.</p>
                 </div>
                 <div class="meta-card">
                     <h4>Розвивальна</h4>
-                    <p class="placeholder-note">📝 Заповніть розвивальну мету.</p>
+                    <p>Розвивати просторову уяву, логічне мислення, уміння аналізувати просторові конфігурації, проводити доведення методом від супротивного та грамотно виконувати геометричні рисунки.</p>
                 </div>
                 <div class="meta-card">
                     <h4>Виховна</h4>
-                    <p class="placeholder-note">📝 Заповніть виховну мету.</p>
+                    <p>Виховувати уважність, наполегливість, культуру математичних записів і мовлення, інтерес до вивчення стереометрії та бачення геометричних образів у навколишньому світі.</p>
                 </div>
             </div>
         </section>
@@ -98,56 +97,382 @@
             <h2>📋 План заняття</h2>
             <ol class="lesson-plan-list">
                 <li>Організаційний момент <span class="time">2 хв</span></li>
-                <li>Актуалізація опорних знань <span class="time">5 хв</span></li>
-                <li>Вивчення нового матеріалу <span class="time">40 хв</span></li>
+                <li>Актуалізація опорних знань (аксіома \(C_{II}\), взаємне розміщення прямих у просторі) <span class="time">5 хв</span></li>
+                <li>Вивчення нового матеріалу: взаємне розміщення прямої і площини; паралельність прямої і площини, ознака, обернена теорема та наслідок <span class="time">40 хв</span></li>
                 <li>Розв'язування типових вправ <span class="time">25 хв</span></li>
-                <li>Підсумок заняття, рефлексія <span class="time">5 хв</span></li>
+                <li>Підсумок заняття, контрольні запитання, рефлексія <span class="time">5 хв</span></li>
                 <li>Домашнє завдання <span class="time">3 хв</span></li>
             </ol>
         </section>
 
-        
-        <section id="theory" class="lesson-section">
+        <section id="theory" class="lesson-section page-break">
             <h2>📖 Теоретичний матеріал</h2>
-            <p class="placeholder-note">📝 Додайте теоретичний матеріал (означення, властивості, формули).</p>
+
+            <h3>1. Взаємне розміщення прямої і площини</h3>
+            <p>Як стверджується в аксіомі \(C_{II}\), якщо дві точки прямої належать площині, то і вся пряма (тобто всі її точки) належить цій площині.</p>
+            <p>Пряма і площина можуть також мати одну спільну точку або не мати спільних точок узагалі. Отже, можна зробити висновок, що є <strong>три випадки взаємного розміщення прямої і площини</strong>:</p>
+            <ul class="def-list">
+                <li>1) пряма може належати площині (мал. 4.1);</li>
+                <li>2) пряма і площина можуть мати одну спільну точку, тобто перетинатися (мал. 4.2);</li>
+                <li>3) пряма і площина можуть взагалі не мати спільних точок (мал. 4.3).</li>
+            </ul>
+
+            <div class="figure-block">
+                <svg width="690" height="205" viewBox="0 0 690 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Взаємне розміщення прямої і площини: мал. 4.1, 4.2, 4.3">
+                    <!-- Мал. 4.1: пряма належить площині -->
+                    <polygon points="15,145 155,145 195,70 55,70" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="1.8"/>
+                    <line x1="48" y1="108" x2="162" y2="108" stroke="#1e293b" stroke-width="2.2"/>
+                    <text x="62" y="99" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                    <text x="32" y="137" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                    <text x="105" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.1</text>
+
+                    <!-- Мал. 4.2: пряма перетинає площину -->
+                    <polygon points="245,145 385,145 425,70 285,70" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="1.8"/>
+                    <line x1="370" y1="30" x2="335" y2="105" stroke="#1e293b" stroke-width="2.2"/>
+                    <line x1="335" y1="105" x2="316.3" y2="145" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="5,4"/>
+                    <line x1="316.3" y1="145" x2="303" y2="173.6" stroke="#1e293b" stroke-width="2.2"/>
+                    <circle cx="335" cy="105" r="3.5" fill="#dc2626"/>
+                    <text x="376" y="38" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                    <text x="344" y="109" font-family="serif" font-style="italic" font-size="16" fill="#dc2626">M</text>
+                    <text x="262" y="137" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                    <text x="335" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.2</text>
+
+                    <!-- Мал. 4.3: пряма паралельна площині -->
+                    <polygon points="475,145 615,145 655,70 515,70" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="1.8"/>
+                    <line x1="495" y1="38" x2="640" y2="38" stroke="#1e293b" stroke-width="2.2"/>
+                    <text x="508" y="29" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                    <text x="492" y="137" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                    <text x="565" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.3</text>
+                </svg>
+                <p class="figure-caption">Випадки взаємного розміщення прямої і площини у просторі</p>
+            </div>
+
+            <h3>2. Паралельність прямої і площини</h3>
+            <div class="definition">
+                <p><strong>Означення.</strong> Пряму і площину називають <strong>паралельними</strong>, якщо вони не мають спільних точок.</p>
+            </div>
+
+            <p>На малюнку 4.3 пряма \(a\) паралельна площині \(\alpha\), що позначають так: \(a \parallel \alpha\).</p>
+            <p>Уявлення про пряму і площину, паралельні між собою, у повсякденному житті можна отримати, наприклад, спостерігаючи за туго натягнутими електричними дротами, які паралельні поверхні землі, або за лінією перетину стіни кімнати зі стелею, яка паралельна підлозі (пряма \(a\) на малюнку 4.5 паралельна площині \(\alpha\)). Зауважимо, що у площині підлоги є пряма \(b\), яка паралельна прямій \(a\).</p>
+
+            <div class="figure-block">
+                <svg width="320" height="215" viewBox="0 0 320 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.5. Ілюстрація паралельності прямої і площини на прикладі кімнати">
+                    <polygon points="25,180 215,180 285,125 95,125" fill="#dbeafe" fill-opacity="0.8" stroke="#2563eb" stroke-width="1.8"/>
+                    <polygon points="95,125 285,125 285,30 95,30" fill="#eff6ff" fill-opacity="0.9" stroke="#64748b" stroke-width="1.5"/>
+                    <polygon points="25,180 95,125 95,30 25,85" fill="#f8fafc" fill-opacity="0.85" stroke="#94a3b8" stroke-width="1.4"/>
+                    <line x1="95" y1="30" x2="285" y2="30" stroke="#dc2626" stroke-width="2.6"/>
+                    <line x1="95" y1="125" x2="285" y2="125" stroke="#1d4ed8" stroke-width="2.6"/>
+                    <text x="188" y="22" font-family="serif" font-style="italic" font-size="16" fill="#dc2626">a</text>
+                    <text x="188" y="143" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">b</text>
+                    <text x="56" y="172" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                    <text x="160" y="203" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.5</text>
+                </svg>
+                <p class="figure-caption">Лінія перетину стіни зі стелею (\(a\)) паралельна площині підлоги (\(\alpha\))</p>
+            </div>
+
+            <p>Доведемо, що наявність у площині \(\alpha\) прямої \(b\), паралельної прямій \(a\), є ознакою паралельності прямої і площини.</p>
+
+            <div class="definition">
+                <p><strong>Теорема 1 (ознака паралельності прямої і площини).</strong> Якщо пряма, яка не лежить у площині, паралельна якій-небудь прямій цієї площини, то вона паралельна і самій площині.</p>
+            </div>
+
+            <div class="figure-block">
+                <svg width="360" height="225" viewBox="0 0 360 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.6. До доведення теореми 1 (ознаки паралельності прямої і площини)">
+                    <polygon points="20,195 255,195 320,115 85,115" fill="#dbeafe" fill-opacity="0.75" stroke="none"/>
+                    <polyline points="94.6,115 85,115 20,195 255,195 320,115 254.6,115" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+                    <line x1="94.6" y1="115" x2="254.6" y2="115" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,4"/>
+                    <polygon points="85,155 245,155 275,30 115,30" fill="#bfdbfe" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="1.6"/>
+                    <line x1="55" y1="155" x2="310" y2="155" stroke="#1e293b" stroke-width="2.2"/>
+                    <line x1="92" y1="80" x2="278" y2="80" stroke="#1e293b" stroke-width="2.2"/>
+                    <path d="M 225,80 Q 262,102 276,155" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,4"/>
+                    <circle cx="276" cy="155" r="3.5" fill="#dc2626"/>
+                    <text x="42" y="185" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                    <text x="122" y="49" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">β</text>
+                    <text x="108" y="72" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                    <text x="68" y="148" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">b</text>
+                    <text x="281" y="173" font-family="serif" font-style="italic" font-size="16" fill="#dc2626">M</text>
+                    <text x="180" y="216" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.6</text>
+                </svg>
+                <p class="figure-caption">До доведення теореми 1 (ознаки паралельності прямої і площини)</p>
+            </div>
+
+            <p><strong>Доведення.</strong> Нехай пряма \(a\) не лежить у площині \(\alpha\), а пряма \(b\) лежить у площині \(\alpha\), причому \(a \parallel b\) (мал. 4.6). Доведемо, що \(a \parallel \alpha\).</p>
+            <ul class="def-list">
+                <li>1) Оскільки \(a \parallel b\), то через прямі \(a\) і \(b\) можна провести площину, назвемо її \(\beta\) (мал. 4.6).</li>
+                <li>2) Тоді пряма \(b\) лежить у кожній із площин \(\alpha\) і \(\beta\), отже, є прямою їх перетину.</li>
+                <li>3) Припустимо, що пряма \(a\) не паралельна площині \(\alpha\), тоді вона її перетинає, тобто має з нею спільну точку \(M\) (мал. 4.6).</li>
+                <li>4) Оскільки \(M \in a\), \(a \subset \beta\), то \(M \in \beta\). Тобто точка \(M\) належить і площині \(\alpha\), і площині \(\beta\), а тому належить прямій \(b\) перетину площин \(\alpha\) і \(\beta\).</li>
+                <li>5) Отже, отримали, що прямі \(a\) і \(b\) перетинаються в точці \(M\), що суперечить умові. Тому наше припущення хибне.</li>
+                <li>6) Отже, пряма \(a\) паралельна площині \(\alpha\).</li>
+            </ul>
+
+            <p>Для розв'язування задач корисною буде теорема, обернена до ознаки паралельності прямої і площини.</p>
+
+            <div class="definition">
+                <p><strong>Теорема 2 (обернена до ознаки паралельності прямої і площини).</strong> Якщо дана пряма паралельна площині, то в цій площині знайдеться пряма, паралельна даній прямій.</p>
+            </div>
+
+            <div class="figure-block">
+                <svg width="360" height="225" viewBox="0 0 360 225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.7. До доведення теореми 2 (оберненої до ознаки паралельності прямої і площини)">
+                    <polygon points="20,195 255,195 320,115 85,115" fill="#dbeafe" fill-opacity="0.75" stroke="none"/>
+                    <polyline points="94.6,115 85,115 20,195 255,195 320,115 254.6,115" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+                    <line x1="94.6" y1="115" x2="254.6" y2="115" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,4"/>
+                    <polygon points="85,155 245,155 275,30 115,30" fill="#bfdbfe" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="1.6"/>
+                    <line x1="55" y1="155" x2="310" y2="155" stroke="#1e293b" stroke-width="2.2"/>
+                    <line x1="92" y1="80" x2="278" y2="80" stroke="#1e293b" stroke-width="2.2"/>
+                    <circle cx="165" cy="155" r="3.5" fill="#1e293b"/>
+                    <path d="M 225,80 Q 262,102 276,155" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,4"/>
+                    <circle cx="276" cy="155" r="3.5" fill="#dc2626"/>
+                    <text x="42" y="185" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                    <text x="122" y="49" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">β</text>
+                    <text x="108" y="72" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                    <text x="68" y="148" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">b</text>
+                    <text x="160" y="175" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">N</text>
+                    <text x="281" y="173" font-family="serif" font-style="italic" font-size="16" fill="#dc2626">M</text>
+                    <text x="180" y="216" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.7</text>
+                </svg>
+                <p class="figure-caption">До доведення теореми 2 (оберненої до ознаки паралельності прямої і площини)</p>
+            </div>
+
+            <p><strong>Доведення.</strong> Нехай \(a\) — дана пряма, \(\alpha\) — дана площина, \(a \parallel \alpha\) (мал. 4.7).</p>
+            <ul class="def-list">
+                <li>1) У площині \(\alpha\) виберемо довільну точку \(N\). Через пряму \(a\) і точку \(N\), що їй не належить, проведемо площину \(\beta\).</li>
+                <li>2) Площина \(\beta\) відмінна від площини \(\alpha\), оскільки проходить через пряму \(a\), яка не належить площині \(\alpha\).</li>
+                <li>3) Оскільки площини \(\alpha\) і \(\beta\) мають спільну точку — точку \(N\), то вони перетинаються по деякій прямій \(b\), що проходить через цю точку. Доведемо, що \(b \parallel a\).</li>
+                <li>4) Прямі \(a\) і \(b\) лежать в одній площині — площині \(\beta\) — і не збігаються. Припустимо, що вони перетинаються в точці \(M\). Оскільки \(M \in b\), \(b \subset \alpha\), то \(M \in \alpha\). Маємо, що точка \(M\) — точка перетину прямої \(a\) з площиною \(\alpha\), а це суперечить умові.</li>
+                <li>5) Отже, наше припущення хибне, тому \(a \parallel b\).</li>
+            </ul>
+
+            <div class="definition">
+                <p><strong>Наслідок.</strong> Якщо пряма паралельна площині, то через будь-яку точку цієї площини можна провести пряму, паралельну даній, і до того ж тільки одну.</p>
+            </div>
+
+            <h3>Контрольні запитання</h3>
+            <ul class="def-list">
+                <li>Яким може бути взаємне розміщення прямої і площини?</li>
+                <li>Дайте означення паралельних прямої і площини. Сформулюйте й доведіть ознаку паралельності прямої і площини.</li>
+                <li>Сформулюйте та доведіть теорему, обернену до ознаки паралельності прямої і площини. Сформулюйте наслідок із цієї теореми.</li>
+            </ul>
         </section>
 
-        <section id="examples" class="lesson-section">
+        <section id="examples" class="lesson-section page-break">
             <h2>💡 Розібрані приклади</h2>
-            <p class="placeholder-note">📝 Додайте розібрані приклади у блоках <code>&lt;div class="example-box"&gt;</code>.</p>
+
+            <div class="example-box">
+                <p><strong>Приклад 1 (Задача 1).</strong> Довести, що коли одна з двох паралельних прямих паралельна деякій площині, то друга пряма або паралельна цій площині, або лежить у цій площині.</p>
+                <div class="figure-block">
+                    <svg width="540" height="205" viewBox="0 0 540 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.8 і Мал. 4.9 до задачі 1">
+                        <!-- Мал. 4.8 -->
+                        <polygon points="20,160 195,160 240,85 65,85" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="1.8"/>
+                        <line x1="60" y1="122" x2="200" y2="122" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="60" y1="45" x2="200" y2="45" stroke="#1e293b" stroke-width="2.2"/>
+                        <text x="74" y="37" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                        <text x="74" y="114" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">b</text>
+                        <text x="38" y="151" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                        <text x="130" y="192" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.8</text>
+                        <!-- Мал. 4.9 -->
+                        <polygon points="295,160 470,160 515,85 340,85" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="1.8"/>
+                        <line x1="335" y1="122" x2="475" y2="122" stroke="#475569" stroke-width="1.8" stroke-dasharray="6,4"/>
+                        <line x1="325" y1="34" x2="465" y2="34" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="355" y1="62" x2="495" y2="62" stroke="#1e293b" stroke-width="2.2"/>
+                        <text x="338" y="26" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">a</text>
+                        <text x="368" y="54" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">b</text>
+                        <text x="348" y="114" font-family="serif" font-style="italic" font-size="16" fill="#475569">c</text>
+                        <text x="313" y="151" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                        <text x="405" y="192" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.9</text>
+                    </svg>
+                    <p class="figure-caption">Випадки розміщення прямої \(b\) відносно площини \(\alpha\) (до задачі 1)</p>
+                </div>
+                <details>
+                    <summary><strong>Доведення:</strong></summary>
+                    <p>Нехай \(a\) і \(b\) — дані прямі, \(a \parallel b\), \(a \parallel \alpha\).</p>
+                    <p>1) Пряма \(b\) може належати площині \(\alpha\) (мал. 4.8) — у цьому випадку умова задачі виконується.</p>
+                    <p>2) Пряма \(b\) може не належати площині \(\alpha\) (мал. 4.9). У площині \(\alpha\), за теоремою, оберненою до ознаки паралельності прямої і площини, існує пряма \(c\), паралельна \(a\). Отже, \(a \parallel c\), \(a \parallel b\). Тоді, за ознакою паралельності прямих, \(b \parallel c\). Ураховуючи, що \(c \subset \alpha\), за ознакою паралельності прямої і площини, отримаємо, що \(b \parallel \alpha\).</p>
+                    <p>Отже, \(b \subset \alpha\) або \(b \parallel \alpha\).</p>
+                </details>
+            </div>
+
+            <div class="example-box">
+                <p><strong>Приклад 2 (Задача 2).</strong> Довести, що коли площина проходить через пряму, паралельну іншій площині, і перетинає цю площину, то пряма перетину площин паралельна даній прямій.</p>
+                <details>
+                    <summary><strong>Доведення:</strong></summary>
+                    <p>Нехай через дану пряму \(a\), паралельну площині \(\alpha\), проходить площина \(\beta\), яка перетинає \(\alpha\) по прямій \(b\) (мал. 4.6). Доведемо, що \(b \parallel a\), від супротивного.</p>
+                    <p>1) Прямі \(a\) і \(b\) лежать в одній площині — площині \(\beta\).</p>
+                    <p>2) Припустимо, що \(a\) і \(b\) перетинаються в точці \(M\). Але тоді точка \(M\) — точка перетину прямої \(a\) і площини \(\alpha\), що суперечить умові.</p>
+                    <p>3) Отже, наше припущення хибне, тому \(a \parallel b\).</p>
+                </details>
+            </div>
+
+            <div class="example-box">
+                <p><strong>Приклад 3 (Задача 3).</strong> Площина, паралельна стороні \(AB\) трикутника \(ABC\), перетинає сторону \(AC\) у точці \(A_1\), а сторону \(BC\) — в точці \(B_1\). Знайти довжину сторони \(AB\), якщо \(A_1B_1 = 10\text{ см}\) і \(AC : A_1C = 5 : 2\).</p>
+                <div class="figure-block">
+                    <svg width="350" height="265" viewBox="0 0 350 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.10 до задачі 3">
+                        <polygon points="50,145 255,145 305,75 100,75" fill="#dbeafe" fill-opacity="0.75" stroke="#2563eb" stroke-width="1.8"/>
+                        <line x1="125" y1="105" x2="105" y2="145" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="5,4"/>
+                        <line x1="197" y1="105" x2="213" y2="145" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="5,4"/>
+                        <line x1="165" y1="25" x2="125" y2="105" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="165" y1="25" x2="197" y2="105" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="105" y1="145" x2="65" y2="225" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="213" y1="145" x2="245" y2="225" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="65" y1="225" x2="245" y2="225" stroke="#1e293b" stroke-width="2.2"/>
+                        <line x1="125" y1="105" x2="197" y2="105" stroke="#dc2626" stroke-width="2.4"/>
+                        <line x1="197" y1="105" x2="265" y2="105" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"/>
+                        <path d="M 245,225 Q 272,165 265,105" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,4"/>
+                        <circle cx="265" cy="105" r="3.2" fill="#dc2626"/>
+                        <circle cx="125" cy="105" r="3.2" fill="#dc2626"/>
+                        <circle cx="197" cy="105" r="3.2" fill="#dc2626"/>
+                        <circle cx="165" cy="25" r="2.8" fill="#1e293b"/>
+                        <circle cx="65" cy="225" r="2.8" fill="#1e293b"/>
+                        <circle cx="245" cy="225" r="2.8" fill="#1e293b"/>
+                        <text x="165" y="18" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">C</text>
+                        <text x="102" y="109" font-family="serif" font-style="italic" font-size="15" fill="#dc2626">A<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+                        <text x="202" y="99" font-family="serif" font-style="italic" font-size="15" fill="#dc2626">B<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+                        <text x="272" y="110" font-family="serif" font-style="italic" font-size="15" fill="#dc2626">M</text>
+                        <text x="48" y="232" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A</text>
+                        <text x="252" y="232" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">B</text>
+                        <text x="72" y="137" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                        <text x="175" y="255" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.10</text>
+                    </svg>
+                    <p class="figure-caption">Перетин площини \(\alpha\), паралельної стороні \(AB\), зі сторонами трикутника \(ABC\)</p>
+                </div>
+                <details>
+                    <summary><strong>Розв'язання:</strong></summary>
+                    <p>1) Прямі \(AB\) і \(A_1B_1\) лежать в одній площині — площині трикутника \(ABC\) (мал. 4.10).</p>
+                    <p>2) Припустимо, що \(AB\) і \(A_1B_1\) перетинаються в точці \(M\).</p>
+                    <p>3) Оскільки \(M \in A_1B_1\), \(A_1B_1 \subset \alpha\), то \(M \in \alpha\). Тоді точка \(M\) є точкою перетину прямої \(AB\) і площини \(\alpha\), що суперечить умові. Отже, \(AB \parallel A_1B_1\).</p>
+                    <p>4) Розглянемо \(\triangle ACB\) і \(\triangle A_1CB_1\). Кут \(C\) у них спільний, \(\angle CB_1A_1 = \angle CBA\) (як відповідні при паралельних прямих \(AB\) і \(A_1B_1\) та січній \(CB\)). Тому \(\triangle ACB \sim \triangle A_1CB_1\) (за двома кутами).</p>
+                    <p>5) Тоді</p>
+                    \[\frac{AB}{A_1B_1} = \frac{AC}{A_1C}, \quad \text{тобто} \quad \frac{AB}{10} = \frac{5}{2}, \quad \text{звідки} \quad AB = 25\text{ (см)}.\]
+                    <p><em>Відповідь:</em> \(25\text{ см}\).</p>
+                </details>
+            </div>
         </section>
-        
 
-        
-
-        <section id="tasks" class="lesson-section">
-            <h2>✏️ </h2>
+        <section id="tasks" class="lesson-section page-break">
+            <h2>✏️ Завдання для самостійної роботи</h2>
             <ol class="tasks-list">
-                <li>Завдання 1</li>
-                <li>Завдання 2</li>
-                <li>Завдання 3</li>
+                <li>
+                    <strong>(Вправа 4.1)</strong> Основа \(AB\) трапеції \(ABCD\) належить площині \(\alpha\) (мал. 4.11), а основа \(DC\) не належить цій площині. Як розміщена пряма \(DC\) відносно площини \(\alpha\)?
+                    <div class="figure-block">
+                        <svg width="310" height="215" viewBox="0 0 310 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.11 до вправи 4.1">
+                            <polygon points="20,180 220,180 280,115 80,115" fill="#dbeafe" fill-opacity="0.75" stroke="none"/>
+                            <polyline points="98.3,115 80,115 20,180 220,180 280,115 205,115" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+                            <line x1="98.3" y1="115" x2="205" y2="115" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <polygon points="85,150 210,150 195,45 125,45" fill="#fef3c7" fill-opacity="0.45" stroke="#1e293b" stroke-width="2.1"/>
+                            <text x="72" y="164" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A</text>
+                            <text x="215" y="164" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">B</text>
+                            <text x="199" y="39" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">C</text>
+                            <text x="111" y="39" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">D</text>
+                            <text x="42" y="171" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                            <text x="155" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.11</text>
+                        </svg>
+                    </div>
+                </li>
+                <li>
+                    <strong>(Вправа 4.4)</strong> Площини \(\alpha\) і \(\beta\) перетинаються по прямій \(n\) (мал. 4.13). У площині \(\alpha\) проведено пряму \(m\), паралельну прямій \(n\). Яке взаємне розміщення прямої \(m\) і площини \(\beta\)?
+                    <div class="figure-block">
+                        <svg width="340" height="215" viewBox="0 0 340 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.13 до вправи 4.4">
+                            <polygon points="20,185 245,185 305,110 80,110" fill="#dbeafe" fill-opacity="0.75" stroke="none"/>
+                            <polyline points="89.7,110 80,110 20,185 245,185 305,110 249.7,110" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+                            <line x1="89.7" y1="110" x2="249.7" y2="110" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <polygon points="80,148 240,148 270,30 110,30" fill="#bfdbfe" fill-opacity="0.55" stroke="#1d4ed8" stroke-width="1.6"/>
+                            <line x1="50" y1="148" x2="295" y2="148" stroke="#1e293b" stroke-width="2.2"/>
+                            <line x1="95" y1="82" x2="255" y2="82" stroke="#dc2626" stroke-width="2.2"/>
+                            <text x="42" y="176" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">β</text>
+                            <text x="118" y="49" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                            <text x="275" y="140" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">n</text>
+                            <text x="235" y="74" font-family="serif" font-style="italic" font-size="16" fill="#dc2626">m</text>
+                            <text x="170" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.13</text>
+                        </svg>
+                    </div>
+                </li>
+                <li>
+                    <strong>(Вправа 4.6)</strong> \(ABCDA_1B_1C_1D_1\) — прямокутний паралелепіпед (мал. 4.14). Запишіть усі прямі:
+                    <br>1) паралельні площині \(ABC\);
+                    <br>2) які перетинають площину \(ABB_1\);
+                    <br>3) які належать площині \(AA_1D\).
+                    <div class="figure-block">
+                        <svg width="310" height="235" viewBox="0 0 310 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.14. Прямокутний паралелепіпед ABCDA1B1C1D1">
+                            <polygon points="55,80 195,80 250,38 110,38" fill="#dbeafe" fill-opacity="0.5"/>
+                            <polygon points="195,80 250,38 250,148 195,190" fill="#bfdbfe" fill-opacity="0.45"/>
+                            <line x1="110" y1="38" x2="110" y2="148" stroke="#64748b" stroke-width="1.7" stroke-dasharray="5,4"/>
+                            <line x1="110" y1="148" x2="55" y2="190" stroke="#64748b" stroke-width="1.7" stroke-dasharray="5,4"/>
+                            <line x1="110" y1="148" x2="250" y2="148" stroke="#64748b" stroke-width="1.7" stroke-dasharray="5,4"/>
+                            <polygon points="55,80 195,80 195,190 55,190" fill="none" stroke="#1e293b" stroke-width="2.1"/>
+                            <polyline points="55,80 110,38 250,38 195,80" fill="none" stroke="#1e293b" stroke-width="2.1"/>
+                            <polyline points="250,38 250,148 195,190" fill="none" stroke="#1e293b" stroke-width="2.1"/>
+                            <text x="38" y="198" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A</text>
+                            <text x="199" y="203" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">D</text>
+                            <text x="256" y="153" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">C</text>
+                            <text x="95" y="144" font-family="serif" font-style="italic" font-size="16" fill="#475569">B</text>
+                            <text x="33" y="83" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+                            <text x="200" y="92" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">D<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+                            <text x="255" y="38" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">C<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+                            <text x="94" y="34" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">B<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+                            <text x="155" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.14</text>
+                        </svg>
+                    </div>
+                </li>
+                <li>
+                    <strong>(Вправа 4.14)</strong> Точка \(N\) не лежить у площині прямокутника \(ABCD\). Доведіть, що пряма \(CD\) паралельна площині \(ABN\).
+                </li>
+                <li>
+                    <strong>(Вправа 4.16)</strong> Через сторону \(ML\) чотирикутника \(KLMN\), у якого \(\angle LNK = \angle NLM\), проведено площину \(\alpha\) (мал. 4.15). Доведіть, що \(NK \parallel \alpha\).
+                    <div class="figure-block">
+                        <svg width="310" height="215" viewBox="0 0 310 215" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Мал. 4.15 до вправи 4.16">
+                            <polygon points="20,180 225,180 285,115 80,115" fill="#dbeafe" fill-opacity="0.75" stroke="none"/>
+                            <polyline points="95,115 80,115 20,180 225,180 285,115 213.3,115" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+                            <line x1="95" y1="115" x2="213.3" y2="115" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,4"/>
+                            <polygon points="85,150 205,150 230,45 115,45" fill="#fef3c7" fill-opacity="0.4" stroke="#1e293b" stroke-width="2.1"/>
+                            <line x1="115" y1="45" x2="205" y2="150" stroke="#1e293b" stroke-width="1.8"/>
+                            <path d="M 142,45 A 27,27 0 0,1 132.6,65.5" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+                            <path d="M 178,150 A 27,27 0 0,1 187.4,129.5" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+                            <text x="68" y="164" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">M</text>
+                            <text x="210" y="164" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">L</text>
+                            <text x="235" y="42" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">K</text>
+                            <text x="100" y="42" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">N</text>
+                            <text x="42" y="171" font-family="serif" font-style="italic" font-size="16" fill="#1d4ed8">α</text>
+                            <text x="155" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#334155">Мал. 4.15</text>
+                        </svg>
+                    </div>
+                </li>
+                <li>
+                    <strong>(Вправа 4.18)</strong> Сторона \(AB\) трикутника \(ABC\) паралельна площині \(\alpha\), а сторони \(CA\) і \(CB\) перетинають площину \(\alpha\) в точках \(K\) і \(L\) відповідно.
+                    <br>1) Доведіть, що \(\triangle CKL \sim \triangle CAB\).
+                    <br>2) Знайдіть \(KL\), якщо \(CK = 3\text{ см}\), \(CA = 7\text{ см}\), \(AB = 14\text{ см}\).
+                </li>
+                <li>
+                    <strong>(Вправа 4.20)</strong> Площина \(\alpha\), яка паралельна основам \(AB\) і \(CD\) трапеції \(ABCD\), перетинає бічні сторони \(AD\) і \(BC\) в точках \(M\) і \(N\) відповідно. Знайдіть \(AB\), якщо \(M\) — середина \(AD\), \(MN = 6\text{ см}\), \(DC = 10\text{ см}\).
+                </li>
+                <li>
+                    <strong>(Вправа 4.27)</strong> Площина \(\alpha\) паралельна стороні \(AB\) трикутника \(ABC\) та перетинає сторони \(AC\) і \(BC\) у точках \(D\) і \(E\) відповідно. Знайдіть \(AC\), якщо \(AD = 8\text{ см}\), \(DE = 3\text{ см}\), \(AB = 7\text{ см}\).
+                </li>
             </ol>
         </section>
 
         <section id="homework" class="lesson-section">
-            <h2></h2>
+            <h2>🏠 Домашнє завдання</h2>
             <div class="homework-box">
-                <p class="placeholder-note">📝 Заповніть вміст.</p>
+                <p><strong>1.</strong> Опрацювати § 4 підручника (Істер О. С., с. 259–262), вивчити означення паралельних прямої і площини, ознаку паралельності прямої і площини, обернену теорему та наслідок із неї; усно відповісти на запитання після параграфа.</p>
+                <p><strong>2.</strong> Виконати письмово вправи з підручника (с. 263–266):</p>
+                <ul class="def-list">
+                    <li>№ 4.2 (стосовно паралелограма \(ABCD\), сторона \(AD\) якого належить площині \(\beta\));</li>
+                    <li>№ 4.7 (знаходження прямих у кубі \(ABCDA_1B_1C_1D_1\) за мал. 4.14);</li>
+                    <li>№ 4.15 (доведення паралельності прямої \(AB\) площині \(DLC\));</li>
+                    <li>№ 4.19 (подібність трикутників та знаходження сторони \(BC\));</li>
+                    <li>№ 4.21 (знаходження відрізка \(KL\) у трапеції \(ABCD\));</li>
+                    <li>№ 4.28 (знаходження відрізка \(AN\) у трикутнику \(ABC\)).</li>
+                </ul>
+                <p><strong>3.</strong> <em>Підготуйтеся до вивчення нового матеріалу:</em> виконати № 4.42 (с. 267).</p>
             </div>
         </section>
 
         <section id="literature" class="lesson-section">
             <h2>📚 Література</h2>
             <ul class="lit-list-lesson">
-                
                 <li>Мерзляк А. Г., Номіровський Д. А., Полонський В. Б., Якір М. С. Математика : алгебра і початки аналізу та геометрія : рівень стандарту : підручник для 10 класу ЗЗСО. Харків : Гімназія, 2018.</li>
-                
-
                 <li>Істер О. С. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10 кл. Київ : Генеза, 2018. 384 с.</li>
-                
-
                 <li>Бевз Г. П., Бевз В. Г. Математика : алгебра і початки аналізу та геометрія, рівень стандарту : підруч. для 10 кл. Київ : Освіта, 2018. 288 с.</li>
-                
             </ul>
         </section>
 
